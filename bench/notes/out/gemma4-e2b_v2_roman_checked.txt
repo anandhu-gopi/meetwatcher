@@ -1,0 +1,48 @@
+  decision launch date: replaces "March 15th is fine according to me."
+  decision launch date: replaces "March 15th works for me."
+  decision ads budget: replaces "Two lakh fifty thousand is enough for Instagram and YouTube."
+  decision ads budget: replaces "Okay, agreed."
+  dropped referral program: replaces "An idea is to also do a referral program with the launch? 100 rupees on every referral."
+  dropped referral program: replaces "Hmm, there is a lot of work on that right now."
+  decision beta testing users: replaces "Let's set a target of 500 beta users for beta testing?"
+  action app testing: replaces "Rahul, will you do the app testing? By Wednesday?"
+  question social media intern: replaces "Should we hire an intern for social media?"
+  decision launch date: replaces "Done, so the launch will be on March 15th."
+  decision launch date: replaces "Wait a minute, March 15th is around Holi. Let's do the launch on March 22nd."
+  decision launch date: replaces "Yes, 22 is better."
+  action app testing: replaces "Yes, I will do it."
+TODO
+  [Open] The launch plan needs to be finalized today. First, the date. (due -) 00:16
+  [Rahul] I will create the landing page by Friday. (due Friday) 00:36
+  [Neha] I will get the vendor contract signed by next Friday. (due agle shukravaar tak) 01:03
+  [Open] We also need a deck of customer feedback for investors. (due -) 01:30
+  [Open] And listen, the testing won't be from me by Wednesday, there is also the landing page. (due -) 02:31
+  [Priya] Okay, I will do the testing by Thursday. (due Thursday tak) 02:37
+SUMMARY
+  * Okay, ads budget two lakh fifty thousand finalized.
+  * Yes, 500 beta users, done.
+  * Okay, March 22nd.
+  * Yes, that is important.
+  * I also spoke to Vikram, he was saying that their legal team is slow.
+  * Great, so everything is clear.
+  * Come on, thanks everyone, bye.
+  * Considered but dropped: referral program
+  * Still open: Perfect. How much should we keep for ads budget?
+  * Still open: I don't know, we need to think about that.
+TIMELINE
+  00:16 final launch plan (action)
+  00:36 landing page creation (action)
+  00:42 ads budget (question)
+  00:56 ads budget (decision)
+  01:03 vendor contract signing (action)
+  01:23 referral program (dropped)
+  01:30 customer feedback deck (action)
+  01:38 customer feedback deck (point)
+  01:47 beta testing users (decision)
+  02:04 social media intern (question)
+  02:09 legal team status (point)
+  02:27 launch date (decision)
+  02:31 app testing timeline (action)
+  02:37 app testing (action)
+  02:43 meeting summary (point)
+  02:46 meeting conclusion (point)

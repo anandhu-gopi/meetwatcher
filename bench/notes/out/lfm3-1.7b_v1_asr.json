@@ -1,0 +1,254 @@
+{
+ "stats": {
+  "secs": 32.2,
+  "prompt_tok": 995,
+  "out_tok": 1729,
+  "prompt_tps": 2558,
+  "out_tps": 54.3,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "point",
+   "about": "Launch date",
+   "text": "Launch plan final is on the 15th March.",
+   "owner": null,
+   "due": "15 march",
+   "q": "",
+   "ts": "00:16",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Rahul's view on launch date",
+   "text": "For me, 15 March is correct.",
+   "owner": null,
+   "due": "15 march",
+   "q": "",
+   "ts": "00:22",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Launch date confirmation",
+   "text": "Neha agrees 15 march works for me.",
+   "owner": null,
+   "due": "15 march",
+   "q": "",
+   "ts": "00:27",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Landing page",
+   "text": "Rahul will build the landing page by Friday.",
+   "owner": "Rahul",
+   "due": "friday",
+   "q": "",
+   "ts": "00:36",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "question",
+   "about": "Budget for ads",
+   "text": "What budget is perfect for ads?",
+   "owner": null,
+   "due": null,
+   "q": "perfect budget कितना रखना है ads का?",
+   "ts": "00:42",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Ads budget",
+   "text": "Neha says two lakh pachis (220,000) enough for Instagram and YouTube.",
+   "owner": null,
+   "due": "two lakh pachas",
+   "q": "",
+   "ts": "00:47",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Vendor contract",
+   "text": "Neha will sign vendor contract by next Friday.",
+   "owner": null,
+   "due": "next friday",
+   "q": "",
+   "ts": "01:03",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Referral program idea",
+   "text": "Rahul suggests a referral program with 100 rupees per referral.",
+   "owner": null,
+   "due": null,
+   "q": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये",
+   "ts": "01:10",
+   "_quote": "ok"
+  },
+  {
+   "t": "dropped",
+   "about": "Referral program",
+   "text": "Neha says we should leave it for now.",
+   "owner": null,
+   "due": null,
+   "q": "",
+   "ts": "01:19",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Customer feedback deck",
+   "text": "Priya will make a customer feedback deck for investors.",
+   "owner": null,
+   "due": null,
+   "q": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा",
+   "ts": "01:30",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Beta testing users target",
+   "text": "Rahul will keep beta testing target at 500 users.",
+   "owner": null,
+   "due": "wednesday",
+   "q": "",
+   "ts": "01:41",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Beta testing target",
+   "text": "Priya says five hundred beta users done by Thursday.",
+   "owner": null,
+   "due": "thursday",
+   "q": "",
+   "ts": "01:47",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "App testing",
+   "text": "Rahul will do app testing by Wednesday.",
+   "owner": "Rahul",
+   "due": "wednesday",
+   "q": "",
+   "ts": "01:51",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Intern hire for social media",
+   "text": "Neha suggests hiring an intern for social media.",
+   "owner": null,
+   "due": null,
+   "q": "एक intern hire करना चाहिए क्या social media के लिए",
+   "ts": "01:59",
+   "_quote": "ok"
+  },
+  {
+   "t": "dropped",
+   "about": "Intern hire",
+   "text": "Priya says she doesn't know about it yet.",
+   "owner": null,
+   "due": null,
+   "q": "",
+   "ts": "02:04",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Legal team speed issue (Vikram)",
+   "text": "Neha mentions Vikram said his legal team is slow.",
+   "owner": null,
+   "due": null,
+   "q": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है",
+   "ts": "02:09",
+   "_quote": "ok"
+  },
+  {
+   "t": "point",
+   "about": "Launch date adjustment (Holiday)",
+   "text": "Priya says 15 March is near Holi, so launch by 22 March.",
+   "owner": null,
+   "due": "22 march",
+   "q": "",
+   "ts": "02:17",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Launch date preference",
+   "text": "Rahul agrees 22 March is better.",
+   "owner": null,
+   "due": "22 march",
+   "q": "",
+   "ts": "02:25",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Launch date final decision",
+   "text": "Neha agrees 22 March.",
+   "owner": null,
+   "due": "22 march",
+   "q": "",
+   "ts": "02:27",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Testing by Priya",
+   "text": "Priya will do testing by Thursday.",
+   "owner": "Priya",
+   "due": "thursday",
+   "q": "",
+   "ts": "02:37",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Testing deadline for Rahul",
+   "text": "Rahul says testing won't be done by Wednesday, also landing page.",
+   "owner": null,
+   "due": null,
+   "q": "",
+   "ts": "02:31",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Testing by Priya",
+   "text": "Priya will do testing by Thursday (repeated? earlier said thursday for Priya's testing).",
+   "owner": "Priya",
+   "due": "thursday",
+   "q": "",
+   "ts": "02:37",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "point",
+   "about": "Launch date finalized at 22 March",
+   "text": "All agree on launch by 22 march.",
+   "owner": null,
+   "due": "22 march",
+   "q": "",
+   "ts": "02:43",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Bye and thanks",
+   "text": "Priya says thanks everyone bye.",
+   "owner": null,
+   "due": null,
+   "q": "",
+   "ts": "02:46",
+   "_quote": "EMPTY"
+  }
+ ],
+ "raw": null
+}

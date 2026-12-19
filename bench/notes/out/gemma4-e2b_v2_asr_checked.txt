@@ -1,0 +1,38 @@
+  decision launch date: replaces "The launch date will be March 15th."
+  decision ads budget: replaces "The ads budget is two lakh fifty thousand for Instagram and YouTube."
+  dropped referral program: replaces "The idea of a referral program with one hundred rupees per referral was proposed but dropped."
+  decision beta testing users: replaces "The target for beta testing is five hundred users."
+  question intern hiring: ts 02:09->02:04
+  point legal team status: ts 02:17->02:09
+  decision launch date: replaces "The launch will be on March 15th."
+  decision launch date: replaces "The launch date will be moved to March 22nd because it is around Holi."
+  decision launch date: replaces "March 22nd is better."
+TODO
+  [Rahul] The landing page will be created by Friday. (due friday) 00:36
+  [Neha] The vendor contract will be signed by next Friday. (due अगले शुक्रवार तक) 01:03
+  [Open] A deck for customer feedback for investors is needed. (due -) 01:30
+  [Rahul] Rahul will do the app testing by Wednesday. (due wednesday तक) 01:51
+  [Priya] Testing will be done by Thursday. (due thursday तक) 02:37
+SUMMARY
+  * The ads budget is finalized at two lakh fifty thousand.
+  * Five hundred beta users are done.
+  * The launch date is March 22nd.
+  * Vikram mentioned that their legal team is slow.
+  * Everything is clear.
+  * Considered but dropped: referral program
+  * Considered but dropped: testing timeline
+  * Still open: It needs to be thought about whether to hire an intern.
+TIMELINE
+  00:36 landing page creation (action)
+  00:56 ads budget (decision)
+  01:03 vendor contract signing (action)
+  01:23 referral program (dropped)
+  01:30 customer feedback deck (action)
+  01:47 beta testing users (decision)
+  01:51 app testing (action)
+  02:04 intern hiring (question)
+  02:09 legal team status (point)
+  02:27 launch date (decision)
+  02:31 testing timeline (dropped)
+  02:37 testing timeline (action)
+  02:43 meeting status (point)

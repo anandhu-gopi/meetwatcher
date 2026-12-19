@@ -1,0 +1,294 @@
+{
+ "stats": {
+  "secs": 47.3,
+  "prompt_tok": 1455,
+  "out_tok": 2289,
+  "prompt_tps": 1614,
+  "out_tps": 49.4,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "ts": "00:16",
+   "q": "आज launch का planned final करना है पहले date",
+   "t": "action",
+   "about": "final launch date",
+   "text": "The final launch date needs to be decided today.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:22",
+   "q": "मेरे हिसाब से पंद्रह march ठीक रहेगा",
+   "t": "decision",
+   "about": "launch date",
+   "text": "March 15th is fine according to Rahul.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:30",
+   "q": "धन तो launch पंद्रह march को होगा",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch will be on March 15th.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:36",
+   "q": "lending पेज में बना दूंगा थ्राई दे तक",
+   "t": "action",
+   "about": "lending page",
+   "text": "I will create the lending page by tomorrow.",
+   "owner": "Rahul",
+   "due": "कल तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:42",
+   "q": "surfet बजट कितना रखना है eggs का",
+   "t": "question",
+   "about": "budget amount",
+   "text": "What should be the budget for eggs?",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:47",
+   "q": "दो लाख पचास हज़ार इनक है instagram और युद्धियों के लिए",
+   "t": "point",
+   "about": "instagram budget",
+   "text": "The budget for Instagram and ads is two lakh fifty thousand.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:54",
+   "q": "ठीक है agree",
+   "t": "decision",
+   "about": "instagram budget",
+   "text": "Agreed on the Instagram budget.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:56",
+   "q": "okay एक्स budget दो लाख पचास हज़ार final",
+   "t": "decision",
+   "about": "ad budget",
+   "text": "The ad budget is finalized at two lakh fifty thousand.",
+   "owner": null,
+   "due": null,
+   "_quote": "NOT FOUND"
+  },
+  {
+   "ts": "01:03",
+   "q": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+   "t": "action",
+   "about": "vendor contract",
+   "text": "I will get the vendor contract signed by next Friday.",
+   "owner": "Neha",
+   "due": "अगले शुक्रवार तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:10",
+   "q": "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये",
+   "t": "dropped",
+   "about": "referral program",
+   "text": "An idea to run a referral program with one hundred rupees on every referral was proposed.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:19",
+   "q": "हम अभी उसमें बहुत काम है यार",
+   "t": "dropped",
+   "about": "referral program",
+   "text": "We have a lot of work on that right now.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:23",
+   "q": "हाँ छोड़ो नेतृत्व अभी नहीं करते",
+   "t": "dropped",
+   "about": "leadership",
+   "text": "Let's drop the leadership for now.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:30",
+   "q": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+   "t": "action",
+   "about": "customer feedback",
+   "text": "Someone should create a customer feedback for investors.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:38",
+   "q": "हाँ book ज़रूरी है",
+   "t": "point",
+   "about": "book requirement",
+   "text": "The book is necessary.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:41",
+   "q": "बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+   "t": "action",
+   "about": "beta testing target",
+   "text": "Keep the target of five hundred beta users for testing.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:47",
+   "q": "हाँ पाँच सौ बीता यूजर्स दं",
+   "t": "decision",
+   "about": "beta testing target",
+   "text": "Five hundred beta users is the target.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:51",
+   "q": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+   "t": "action",
+   "about": "testing",
+   "text": "Rahul, you will do the testing by tomorrow.",
+   "owner": "Rahul",
+   "due": "वेन जले तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:56",
+   "q": "हाँ कर लूँगा",
+   "t": "decision",
+   "about": "testing",
+   "text": "Rahul will do it.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:59",
+   "q": "एक intern hire करना चाहिए क्या social media के लिए",
+   "t": "question",
+   "about": "intern hire",
+   "text": "Should we hire an intern for social media?",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:04",
+   "q": "पता नहीं उसके बारे में सोचना पड़ेगा",
+   "t": "question",
+   "about": "intern hire",
+   "text": "We will have to think about it.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:09",
+   "q": "बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है",
+   "t": "point",
+   "about": "legal team",
+   "text": "Bikram mentioned that their legal team is slow.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:17",
+   "q": "अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+   "t": "decision",
+   "about": "launch date",
+   "text": "Since March 15th is around Holi, let's do March 22nd.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:25",
+   "q": "हाँ बाईस better है",
+   "t": "decision",
+   "about": "launch date",
+   "text": "March 22nd is better.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:27",
+   "q": "okay बाईस march",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch is March 22nd.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:31",
+   "q": "और सुन testing मेरे से व्यंजलि तक नहीं होगा लंडिंग पेज भी है",
+   "t": "decision",
+   "about": "testing responsibility",
+   "text": "Testing will not be from me to Vyanjali because there is a landing page.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:37",
+   "q": "ठीक है टेस्टिंग में कर लेती हूँ धर्षा दे तक",
+   "t": "action",
+   "about": "testing",
+   "text": "I will do the testing by tomorrow.",
+   "owner": "Priya",
+   "due": "धर्षा दे तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:43",
+   "q": "bread तो सब player है",
+   "t": "point",
+   "about": "player status",
+   "text": "Bread is all players.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:46",
+   "q": "चलो thanks everyone bye",
+   "t": "decision",
+   "about": "meeting end",
+   "text": "Meeting ends.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  }
+ ],
+ "raw": null
+}

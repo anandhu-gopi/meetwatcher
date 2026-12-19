@@ -1,0 +1,74 @@
+{
+ "stats": {
+  "secs": 14.0,
+  "prompt_tok": 894,
+  "out_tok": 543,
+  "prompt_tps": 1410,
+  "out_tps": 40.7,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The launch date was finalized as March 22nd.",
+   "owner": null,
+   "due": null,
+   "q": "पंद्रह march ठीक रहेगा",
+   "ts": "00:22",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Budget Finalization",
+   "text": "The budget for Instagram and YouTube is finalized at two lakh fifty thousand.",
+   "owner": null,
+   "due": null,
+   "q": "एक्स budget दो लाख पचास हजार final",
+   "ts": "00:56",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Contract Signing",
+   "text": "Neha will get the vendor contract signed by next Friday.",
+   "owner": "Neha",
+   "due": "next Friday",
+   "q": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+   "ts": "01:03",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Testing Target",
+   "text": "The testing target is set at five hundred users.",
+   "owner": null,
+   "due": null,
+   "q": "बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+   "ts": "01:41",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Testing Execution",
+   "text": "Rahul will handle the testing up to January.",
+   "owner": "Rahul",
+   "due": "January",
+   "q": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+   "ts": "01:51",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Launch Date Change",
+   "text": "The launch date was changed to March 22nd.",
+   "owner": null,
+   "due": null,
+   "q": "एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+   "ts": "02:17",
+   "_quote": "ok"
+  }
+ ],
+ "raw": null
+}

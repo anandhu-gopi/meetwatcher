@@ -1,0 +1,29 @@
+Write a short English title for one line of a meeting held in Hindi and English.
+
+The line marked ">" is the note. The other lines are context, so you know what it is about.
+title: at most 8 words, plain English. Translate the Hindi words. Keep every date, number and name exactly as said in the marked line. Do not add anything that was not said. Do not include who will do it.
+keep: false only if the marked line is ordinary chat: a story, an opinion, a greeting or thanks. Otherwise true.
+
+Examples
+
+Kind: task
+  Asha: किचन का क्या करना है
+> Dev: मैं सोमवार तक प्लंबर को बुला लूंगा
+  Asha: ठीक है
+{"keep": true, "title": "Call the plumber by Monday"}
+
+Kind: decision
+> Asha: ओके पेंटिंग का बजट तीस हजार फाइनल
+  Dev: डन
+{"keep": true, "title": "Painting budget is 30,000"}
+
+Kind: dropped idea
+  Dev: नए परदे भी ले लें क्या
+> Asha: नहीं रहने दो अभी
+{"keep": true, "title": "New curtains, not now"}
+
+Kind: task
+  Asha: बचपन में हम वहां जाते थे
+> Dev: हां मुझे वो जगह बहुत पसंद थी
+  Asha: सही बात है
+{"keep": false, "title": "Liked that place"}

@@ -1,0 +1,74 @@
+  action launch month Rahul: owner Rahul->Open
+  action launch month Neha: owner Neha->Open
+  action ads budget Neha: CHECK missing ['2400000']; owner Neha->Open
+  action referral program Rahul: owner Rahul->Open
+  action feedback deck Neha: owner Neha->Open
+  action launch date adjustment Rahul: owner Rahul->Open
+  action launch date Rahul: replaces "Yes, twenty-two is better."
+TODO
+  [Priya] Hi Priya, I am looking at the product. (due -) 00:03
+  [Rahul] I am Rahul from engineering. (due -) 00:08
+  [Neha] And I am Neha from marketing and vendors. (due -) 00:11
+  [Open] In my opinion, fifteen March is fine. (due पंद्रह march) 00:22
+  [Open] Yes, fifteen March works for me. (due पंद्रह march) 00:27
+  [Rahul] I will make the landing page by Friday. (due friday) 00:36
+  [Open] Two lakh pachis (2400000?) enough for Instagram and YouTube. (due दो लाख पचास हज़ार) 00:47
+  [Open] Okay, ads budget two lakh pachis is final. (due दो लाख पचास हज़ार) 00:56
+  [Neha] I will sign the vendor contract by next Friday. (due अगले शुक्रवार) 01:03
+  [Open] An idea is to do a referral program with launch, each referral costs one hundred rupees. (due -) 01:10
+  [Open] Okay fine. (due -) 01:27
+  [Open] Priya will make a customer feedback deck for investors. (due -) 01:30
+  [Open] Yes, that's important. (due -) 01:38
+  [Rahul] Target five hundred users for beta testing. (due पांच सौ users) 01:41
+  [Open] Yes, five hundred beta users are done. (due -) 01:47
+  [Rahul] App testing, Rahul will do it by Wednesday. (due wednesday) 01:51
+  [Rahul] Yes, I will do it. (due -) 01:56
+  [Open] Good, one minute fifteen March is near Holi; they go for launch on twenty-two March. (due बाईस march) 02:17
+  [Open] Okay, twenty-two March. (due बाईस march) 02:27
+  [Priya] Okay, I will do testing by Thursday. (due thursday) 02:37
+  [Open] Let's thank everyone and say goodbye. (due -) 02:46
+SUMMARY
+  * Today the launch plan needs to be finalized first, on a date.
+  * Then the launch will be on fifteen March.
+  * Okay, agreed.
+  * Considered but dropped: referral program
+  * Considered but dropped: intern hire
+  * Still open: Perfect, what budget should we keep for ads?
+  * Still open: Hmm, there's a lot of work in it right now.
+  * Still open: An intern should be hired for social media, right?
+  * Still open: There was also a conversation with Vikram saying his legal team is slow.
+  * Still open: And for testing, it won't be me by Wednesday; also the landing page.
+  * Still open: Great, everything is clear.
+TIMELINE
+  00:03 introduction (action)
+  00:08 introduction Rahul (action)
+  00:11 introduction Neha (action)
+  00:16 launch plan date (decision)
+  00:22 launch month Rahul (action)
+  00:27 launch month Neha (action)
+  00:30 launch date (decision)
+  00:36 landing page Rahul (action)
+  00:42 ads budget (question)
+  00:47 ads budget Neha (action)
+  00:54 agreement ads budget (decision)
+  00:56 ads budget finalization (action)
+  01:03 vendor contract Neha (action)
+  01:10 referral program Rahul (action)
+  01:19 referral program feasibility (question)
+  01:23 referral program (dropped)
+  01:27 agreement on referral (action)
+  01:30 feedback deck Neha (action)
+  01:38 feedback deck importance (action)
+  01:41 beta testing Rahul (action)
+  01:47 beta testing completion (action)
+  01:51 app testing Rahul (action)
+  01:56 app testing completion (action)
+  01:59 intern hire question (question)
+  02:04 intern hire (dropped)
+  02:09 legal team speed (question)
+  02:17 launch date adjustment Rahul (action)
+  02:27 launch date Rahul (action)
+  02:31 testing deadline Rahul (question)
+  02:37 testing Rahya (action)
+  02:43 overall clarity (question)
+  02:46 farewell (action)

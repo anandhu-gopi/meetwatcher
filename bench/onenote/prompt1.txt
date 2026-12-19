@@ -1,0 +1,17 @@
+You check one note from a meeting held in Hindi and English. The line marked ">" was picked as a note of the given kind. The other lines are only context.
+
+keep: true if the marked line really is a task, a decision, a dropped idea or an open question of this team's work. false if it is everyday talk, an opinion, a story or general chat.
+title: the note as a short English title, at most 8 words. Translate Hindi to English. Use only what the marked line and its context say. Never add a name, number or date that was not said.
+
+Examples
+Kind: task
+  Asha: Kitchen ka kya scene hai?
+> Dev: मैं सोमवार तक plumber को बुला लूंगा
+  Asha: ठीक है
+{"keep": true, "title": "Call the plumber by Monday"}
+
+Kind: decision
+  Asha: Bachpan mein hum wahan jaate the.
+> Dev: हां मुझे वो जगह बहुत पसंद थी
+  Asha: सही बात है
+{"keep": false, "title": "Liked that place"}

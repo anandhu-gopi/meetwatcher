@@ -1,0 +1,114 @@
+{
+ "stats": {
+  "secs": 23.0,
+  "prompt_tok": 873,
+  "out_tok": 898,
+  "prompt_tps": 1244,
+  "out_tps": 40.4,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The launch date was finalized as March 15th, but then changed to March 22nd.",
+   "owner": "Priya",
+   "due": null,
+   "q": "pंद्रह march ठीक रहेगा",
+   "ts": "00:22",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "decision",
+   "about": "Ad Budget",
+   "text": "The advertising budget was finalized at two lakh fifty thousand.",
+   "owner": "Priya",
+   "due": null,
+   "q": "ads budget दो लाख पचास हज़ार final",
+   "ts": "00:56",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Landing Page Creation",
+   "text": "Rahul will create the landing page by Friday.",
+   "owner": "Rahul",
+   "due": "friday",
+   "q": "landing page मैं बना दूंगा friday तक",
+   "ts": "00:36",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Vendor Contract Signing",
+   "text": "Neha will get the vendor contract signed by next Friday.",
+   "owner": "Neha",
+   "due": "next friday",
+   "q": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक",
+   "ts": "01:03",
+   "_quote": "ok"
+  },
+  {
+   "t": "dropped",
+   "about": "Referral Program",
+   "text": "The idea of launching a referral program with a hundred rupees per referral was dropped.",
+   "owner": null,
+   "due": null,
+   "q": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये",
+   "ts": "01:10",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Customer Feedback Deck",
+   "text": "A deck for customer feedback for investors needs to be created.",
+   "owner": "Rahul",
+   "due": null,
+   "q": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा",
+   "ts": "01:30",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Beta Users Target",
+   "text": "The target for beta users was set at five hundred.",
+   "owner": "Priya",
+   "due": null,
+   "q": "beta testing के लिए पांच सौ users का target रखें",
+   "ts": "01:41",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "App Testing",
+   "text": "Rahul will conduct app testing by Wednesday.",
+   "owner": "Rahul",
+   "due": "wednesday",
+   "q": "app testing राहुल तुम कर लोगे wednesday तक",
+   "ts": "01:51",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "App Testing",
+   "text": "Priya will conduct testing by Thursday.",
+   "owner": "Priya",
+   "due": "thursday",
+   "q": "testing मैं कर लेती हूं thursday तक",
+   "ts": "02:37",
+   "_quote": "ok"
+  },
+  {
+   "t": "question",
+   "about": "Intern Hiring",
+   "text": "There was a question about hiring an intern for social media.",
+   "owner": null,
+   "due": null,
+   "q": "एक intern hire करना चाहिए क्या social media के लिए",
+   "ts": "01:59",
+   "_quote": "ok"
+  }
+ ],
+ "raw": null
+}

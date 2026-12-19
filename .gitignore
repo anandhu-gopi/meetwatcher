@@ -1,0 +1,30 @@
+models/
+bench/.venv/
+bench/audio/
+.DS_Store
+testset/raw/
+testset/audio/
+testset/out/
+friend-kit.zip
+bench/patches/summary/llama.xcframework/
+backup/
+*.app
+*.zip
+.build/
+DerivedData/
+xcuserdata/
+__pycache__/
+
+# Keys and settings that must never go to GitHub
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Recordings
+*.m4a
+*.caf
+Meetings/

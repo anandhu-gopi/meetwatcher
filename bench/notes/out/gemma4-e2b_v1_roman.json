@@ -1,0 +1,104 @@
+{
+ "stats": {
+  "secs": 21.6,
+  "prompt_tok": 988,
+  "out_tok": 799,
+  "prompt_tps": 790,
+  "out_tps": 39.4,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The launch date was finalized.",
+   "owner": "Priya",
+   "due": null,
+   "q": "Aaj launch ka plan final karna hai. Pehle date.",
+   "ts": "00:16",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Ad Budget",
+   "text": "The advertising budget was finalized.",
+   "owner": "Priya",
+   "due": null,
+   "q": "Budget kitna rakhna hai ads ka?",
+   "ts": "00:42",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The launch date was changed to March 22nd.",
+   "owner": "Priya",
+   "due": null,
+   "q": "15 March theek rahega.",
+   "ts": "00:22",
+   "_quote": "ok"
+  },
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The final launch date is March 22nd.",
+   "owner": "Neha",
+   "due": null,
+   "q": "15 March theek rahega.",
+   "ts": "02:27",
+   "_quote": "WRONG TS"
+  },
+  {
+   "t": "action",
+   "about": "Landing Page Creation",
+   "text": "Rahul will create the landing page by Friday.",
+   "owner": "Rahul",
+   "due": "Friday tak",
+   "q": "Landing page main bana dunga, Friday tak.",
+   "ts": "00:36",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "Vendor Contract Signing",
+   "text": "Neha will get the vendor contract signed by next Friday.",
+   "owner": "Neha",
+   "due": "agle shukravaar tak",
+   "q": "Vendor contract main sign karwa lungi, agle shukravaar tak.",
+   "ts": "01:03",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "App Testing",
+   "text": "Rahul will do the app testing by Wednesday.",
+   "owner": "Rahul",
+   "due": "Wednesday tak",
+   "q": "App testing Rahul tum kar loge? Wednesday tak?",
+   "ts": "01:51",
+   "_quote": "ok"
+  },
+  {
+   "t": "action",
+   "about": "App Testing",
+   "text": "Priya will handle the app testing by Thursday.",
+   "owner": "Priya",
+   "due": "Thursday tak",
+   "q": "App testing Rahul tum kar loge? Wednesday tak?",
+   "ts": "02:37",
+   "_quote": "WRONG TS"
+  },
+  {
+   "t": "action",
+   "about": "Customer Feedback Deck",
+   "text": "Someone needs to create a customer feedback deck for investors.",
+   "owner": null,
+   "due": null,
+   "q": "Customer feedback ka ek deck bhi chahiye investors ke liye, koi bana dega.",
+   "ts": "01:30",
+   "_quote": "ok"
+  }
+ ],
+ "raw": null
+}

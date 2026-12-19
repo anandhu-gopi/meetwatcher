@@ -1,0 +1,351 @@
+{
+ "lines": [
+  [
+   "00:03",
+   "Priya",
+   "hi i'm priya मैं product देखती हूं"
+  ],
+  [
+   "00:08",
+   "Rahul",
+   "मैं राहुल engineering से"
+  ],
+  [
+   "00:11",
+   "Neha",
+   "और मैं नेहा marketing और vendors"
+  ],
+  [
+   "00:16",
+   "Priya",
+   "आज launch का plan final करना है पहले date"
+  ],
+  [
+   "00:22",
+   "Rahul",
+   "मेरे हिसाब से पंद्रह march ठीक रहेगा"
+  ],
+  [
+   "00:27",
+   "Neha",
+   "हां पंद्रह march works for me"
+  ],
+  [
+   "00:30",
+   "Priya",
+   "done तो launch पंद्रह march को होगा"
+  ],
+  [
+   "00:36",
+   "Rahul",
+   "landing page मैं बना दूंगा friday तक"
+  ],
+  [
+   "00:42",
+   "Priya",
+   "perfect budget कितना रखना है ads का"
+  ],
+  [
+   "00:47",
+   "Neha",
+   "दो लाख पचास हज़ार enough है instagram और youtube के लिए"
+  ],
+  [
+   "00:54",
+   "Rahul",
+   "ठीक है agreed"
+  ],
+  [
+   "00:56",
+   "Priya",
+   "okay ads budget दो लाख पचास हज़ार final"
+  ],
+  [
+   "01:03",
+   "Neha",
+   "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक"
+  ],
+  [
+   "01:10",
+   "Rahul",
+   "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये"
+  ],
+  [
+   "01:19",
+   "Neha",
+   "हम्म अभी उसमें बहुत काम है यार"
+  ],
+  [
+   "01:23",
+   "Priya",
+   "हां छोड़ो referral अभी नहीं करते"
+  ],
+  [
+   "01:27",
+   "Rahul",
+   "okay fine"
+  ],
+  [
+   "01:30",
+   "Priya",
+   "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा"
+  ],
+  [
+   "01:38",
+   "Neha",
+   "हां वो ज़रूरी है"
+  ],
+  [
+   "01:41",
+   "Rahul",
+   "beta testing के लिए पांच सौ users का target रखें"
+  ],
+  [
+   "01:47",
+   "Priya",
+   "हां पांच सौ beta users done"
+  ],
+  [
+   "01:51",
+   "Priya",
+   "app testing राहुल तुम कर लोगे wednesday तक"
+  ],
+  [
+   "01:56",
+   "Rahul",
+   "हां कर लूंगा"
+  ],
+  [
+   "01:59",
+   "Neha",
+   "एक intern hire करना चाहिए क्या social media के लिए"
+  ],
+  [
+   "02:04",
+   "Priya",
+   "पता नहीं उसके बारे में सोचना पड़ेगा"
+  ],
+  [
+   "02:09",
+   "Neha",
+   "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+  ],
+  [
+   "02:17",
+   "Priya",
+   "अच्छा एक minute पंद्रह march को तो होली के आस पास है launch बाईस march कर देते हैं"
+  ],
+  [
+   "02:25",
+   "Rahul",
+   "हां बाईस better है"
+  ],
+  [
+   "02:27",
+   "Neha",
+   "okay बाईस march"
+  ],
+  [
+   "02:31",
+   "Rahul",
+   "और सुन testing मेरे से wednesday तक नहीं होगा landing page भी है"
+  ],
+  [
+   "02:37",
+   "Priya",
+   "ठीक है testing मैं कर लेती हूं thursday तक"
+  ],
+  [
+   "02:43",
+   "Neha",
+   "great तो सब clear है"
+  ],
+  [
+   "02:46",
+   "Priya",
+   "चलो thanks everyone bye"
+  ]
+ ],
+ "items": [
+  {
+   "ts": "00:22",
+   "q": "मेरे हिसाब से पंद्रह march ठीक रहेगा",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch date will be March 15th.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "00:30",
+   "q": "done तो launch पंद्रह march को होगा",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch will be on March 15th.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "00:36",
+   "q": "landing page मैं बना दूंगा friday तक",
+   "t": "action",
+   "about": "landing page creation",
+   "text": "The landing page will be created by Friday.",
+   "owner": "Rahul",
+   "due": "friday"
+  },
+  {
+   "ts": "00:47",
+   "q": "दो लाख पचास हज़ार enough है instagram और youtube के लिए",
+   "t": "decision",
+   "about": "ads budget",
+   "text": "The ads budget is two lakh fifty thousand for Instagram and YouTube.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "00:56",
+   "q": "okay ads budget दो लाख पचास हज़ार final",
+   "t": "decision",
+   "about": "ads budget",
+   "text": "The ads budget is finalized at two lakh fifty thousand.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:03",
+   "q": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक",
+   "t": "action",
+   "about": "vendor contract signing",
+   "text": "The vendor contract will be signed by next Friday.",
+   "owner": "Neha",
+   "due": "अगले शुक्रवार तक"
+  },
+  {
+   "ts": "01:10",
+   "q": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये",
+   "t": "dropped",
+   "about": "referral program",
+   "text": "The idea of a referral program with one hundred rupees per referral was proposed but dropped.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:23",
+   "q": "हां छोड़ो referral अभी नहीं करते",
+   "t": "dropped",
+   "about": "referral program",
+   "text": "The referral program will not be done right now.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:30",
+   "q": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा",
+   "t": "action",
+   "about": "customer feedback deck",
+   "text": "A deck for customer feedback for investors is needed.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:41",
+   "q": "beta testing के लिए पांच सौ users का target रखें",
+   "t": "decision",
+   "about": "beta testing users",
+   "text": "The target for beta testing is five hundred users.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:47",
+   "q": "हां पांच सौ beta users done",
+   "t": "decision",
+   "about": "beta testing users",
+   "text": "Five hundred beta users are done.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "01:51",
+   "q": "app testing राहुल तुम कर लोगे wednesday तक",
+   "t": "action",
+   "about": "app testing",
+   "text": "Rahul will do the app testing by Wednesday.",
+   "owner": "Rahul",
+   "due": "wednesday तक"
+  },
+  {
+   "ts": "02:09",
+   "q": "पता नहीं उसके बारे में सोचना पड़ेगा",
+   "t": "question",
+   "about": "intern hiring",
+   "text": "It needs to be thought about whether to hire an intern.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:17",
+   "q": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है",
+   "t": "point",
+   "about": "legal team status",
+   "text": "Vikram mentioned that their legal team is slow.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:17",
+   "q": "अच्छा एक minute पंद्रह march को तो होली के आस पास है launch बाईस march कर देते हैं",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch date will be moved to March 22nd because it is around Holi.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:25",
+   "q": "हां बाईस better है",
+   "t": "decision",
+   "about": "launch date",
+   "text": "March 22nd is better.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:27",
+   "q": "okay बाईस march",
+   "t": "decision",
+   "about": "launch date",
+   "text": "The launch date is March 22nd.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:31",
+   "q": "और सुन testing मेरे से wednesday तक नहीं होगा landing page भी है",
+   "t": "dropped",
+   "about": "testing timeline",
+   "text": "Testing will not be done by Wednesday as the landing page is also pending.",
+   "owner": null,
+   "due": null
+  },
+  {
+   "ts": "02:37",
+   "q": "ठीक है testing मैं कर लेती हूं thursday तक",
+   "t": "action",
+   "about": "testing timeline",
+   "text": "Testing will be done by Thursday.",
+   "owner": "Priya",
+   "due": "thursday तक"
+  },
+  {
+   "ts": "02:43",
+   "q": "great तो सब clear है",
+   "t": "point",
+   "about": "meeting status",
+   "text": "Everything is clear.",
+   "owner": null,
+   "due": null
+  }
+ ]
+}

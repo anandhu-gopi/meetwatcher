@@ -1,0 +1,194 @@
+{
+ "stats": {
+  "secs": 33.7,
+  "prompt_tok": 1056,
+  "out_tok": 1692,
+  "prompt_tps": 2150,
+  "out_tps": 51.0,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "point",
+   "about": "Launch date",
+   "text": "Launch is planned for the 15th March.",
+   "owner": null,
+   "due": "15 march",
+   "q": "Priya: आज launch का planned final करना है पहले date",
+   "ts": "00:16",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "decision",
+   "about": "Launch month",
+   "text": "Rahul says 15 march is correct for him.",
+   "owner": "Rahul",
+   "due": "march 15",
+   "q": "Rahul: मेरे हिसाब से पंद्रह march ठीक रहेगा",
+   "ts": "00:22",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Budget for surfet (Instagram and Yudhioni)",
+   "text": "Neha says budget is two lakh pachis thousand.",
+   "owner": null,
+   "due": "two lakh pachas thousand",
+   "q": "Priya: surfet बजट कितना रखना है eggs का",
+   "ts": "00:42",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "decision",
+   "about": "Instagram budget final amount",
+   "text": "Final budget for Instagram is two lakh pachas thousand.",
+   "owner": null,
+   "due": "two lakh pachas thousand",
+   "q": "Priya: okay एक्स budget दो लाख पचास हजार final",
+   "ts": "00:56",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "action",
+   "about": "Vendor contract mic sign",
+   "text": "Neha will sign vendor contract mic by next Friday.",
+   "owner": null,
+   "due": "next friday",
+   "q": "Neha: वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+   "ts": "01:03",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Program launch cost per 'रेत रल' page",
+   "text": "Rahul says an idea of 100 rupees for every 'रेत रल program' with launch.",
+   "owner": null,
+   "due": "every 'रेत रल' page",
+   "q": "Rahul: एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये",
+   "ts": "01:10",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "question",
+   "about": "Project scope for Rahul",
+   "text": "Neha says there is a lot of work in it right now.",
+   "owner": null,
+   "due": null,
+   "q": "Neha: हम अभी उसमें बहुत काम है यार",
+   "ts": "01:19",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Leadership not starting yet",
+   "text": "Priya says leadership is not doing it now.",
+   "owner": null,
+   "due": null,
+   "q": "Priya: हाँ छोड़ो नेतृत्व अभी नहीं करते",
+   "ts": "01:23",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "decision",
+   "about": "Launch target users",
+   "text": "Priya agrees to five hundred past users as test target.",
+   "owner": null,
+   "due": "five hundred past users",
+   "q": "Priya: हाँ पाँच सौ बीता यूजर्स दं",
+   "ts": "01:47",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Testing target by Rahul",
+   "text": "Rahul says test for five hundred users.",
+   "owner": null,
+   "due": "five hundred users",
+   "q": "Neha: एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+   "ts": "01:51",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "action",
+   "about": "Intern hire for social media",
+   "text": "Neha suggests hiring an intern for social media.",
+   "owner": null,
+   "due": null,
+   "q": "Neha: एक intern hire करना चाहिए क्या social media के लिए",
+   "ts": "01:59",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Legal team status",
+   "text": "Neha mentions legal team is slow.",
+   "owner": null,
+   "due": null,
+   "q": "Neha: बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है",
+   "ts": "02:09",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Launch around Holi, 15 march is fine",
+   "text": "Priya says one minute before 15 march launch is during Holi.",
+   "owner": null,
+   "due": "around holi / march 15",
+   "q": "Priya: अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+   "ts": "02:17",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "decision",
+   "about": "Launch month preference",
+   "text": "Rahul agrees 'bias' (22 March) is better.",
+   "owner": null,
+   "due": "march 22",
+   "q": "Rahul: हाँ बाईस better है",
+   "ts": "02:25",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Testing not reaching Dhaka until London page",
+   "text": "Rahul says testing won't reach Dhaka to London page.",
+   "owner": null,
+   "due": "to london page (not dhaka)",
+   "q": "Rahul: बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+   "ts": "02:31",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Testing till Dharka (Dharash?)",
+   "text": "Priya says she will do testing till Dharak/De?",
+   "owner": null,
+   "due": "till dharak/de",
+   "q": "Priya: हाँ कर लेती हूँ धर्षा दे तक",
+   "ts": "02:37",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "point",
+   "about": "Bread for all players",
+   "text": "Neha says bread is for all player.",
+   "owner": null,
+   "due": null,
+   "q": "Neha: bread तो सब player है",
+   "ts": "02:43",
+   "_quote": "NOT FOUND"
+  },
+  {
+   "t": "action",
+   "about": "Thanks everyone and bye",
+   "text": "Priya says thanks to everyone, bye.",
+   "owner": null,
+   "due": null,
+   "q": "Priya: चलो thanks everyone bye",
+   "ts": "02:46",
+   "_quote": "NOT FOUND"
+  }
+ ],
+ "raw": null
+}

@@ -1,0 +1,1679 @@
+[
+ {
+  "meeting": "practice-exact",
+  "kind": "decision",
+  "q": "done तो launch पंद्रह march को होगा",
+  "clean": "launch 15 March को होगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 22,
+    "speaker": "Rahul",
+    "text": "मेरे हिसाब से पंद्रह march ठीक रहेगा"
+   },
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "हां पंद्रह march works for me"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "done तो launch पंद्रह march को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "landing page मैं बना दूंगा friday तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "perfect budget कितना रखना है ads का"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Launch on 15 March",
+  "in": 393,
+  "new": 393,
+  "out": 7,
+  "s": 0.36353421211242676
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "action",
+  "q": "landing page मैं बना दूंगा friday तक",
+  "clean": "landing page मैं बना दूंगा Friday तक",
+  "owner": "Rahul",
+  "due": "friday तक",
+  "lines": [
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "हां पंद्रह march works for me"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "done तो launch पंद्रह march को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "landing page मैं बना दूंगा friday तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "perfect budget कितना रखना है ads का"
+   },
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हज़ार enough है instagram और youtube के लिए"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Make landing page by Friday",
+  "in": 395,
+  "new": 289,
+  "out": 6,
+  "s": 0.239577054977417
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "decision",
+  "q": "okay ads budget दो लाख पचास हज़ार final",
+  "clean": "ads budget 2,50,000 final",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हज़ार enough है instagram और youtube के लिए"
+   },
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है agreed"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "okay ads budget दो लाख पचास हज़ार final"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Ads budget is 250,000 final",
+  "in": 393,
+  "new": 287,
+  "out": 10,
+  "s": 0.2990250587463379
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "action",
+  "q": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक",
+  "clean": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक",
+  "owner": "Neha",
+  "due": "अगले शुक्रवार तक",
+  "lines": [
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है agreed"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "okay ads budget दो लाख पचास हज़ार final"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "vendor contract मैं sign करवा लूंगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम्म अभी उसमें बहुत काम है यार"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "I will sign the vendor contract by next Friday",
+  "in": 401,
+  "new": 295,
+  "out": 10,
+  "s": 0.30051088333129883
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "dropped",
+  "q": "हां छोड़ो referral अभी नहीं करते",
+  "clean": "referral program launch हर",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है referral program भी launch के साथ कर दें हर referral पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम्म अभी उसमें बहुत काम है यार"
+   },
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हां छोड़ो referral अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "okay fine"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Referral program launch (no details given)",
+  "in": 390,
+  "new": 284,
+  "out": 9,
+  "s": 0.2828958034515381
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "action",
+  "q": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा",
+  "clean": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हां छोड़ो referral अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "okay fine"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा"
+   },
+   {
+    "start": 98,
+    "speaker": "Neha",
+    "text": "हां वो ज़रूरी है"
+   },
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "beta testing के लिए पांच सौ users का target रखें"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Make a deck for investors on customer feedback",
+  "in": 406,
+  "new": 300,
+  "out": 9,
+  "s": 0.2762579917907715
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "decision",
+  "q": "beta testing के लिए पांच सौ users का target रखें",
+  "clean": "beta testing के लिए 500 users का target रखें",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक deck भी चाहिए investors के लिए कोई बना देगा"
+   },
+   {
+    "start": 98,
+    "speaker": "Neha",
+    "text": "हां वो ज़रूरी है"
+   },
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "beta testing के लिए पांच सौ users का target रखें"
+   },
+   {
+    "start": 107,
+    "speaker": "Priya",
+    "text": "हां पांच सौ beta users done"
+   },
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "app testing राहुल तुम कर लोगे wednesday तक"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Target 500 users for beta test",
+  "in": 398,
+  "new": 292,
+  "out": 8,
+  "s": 0.26599788665771484
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "action",
+  "q": "app testing राहुल तुम कर लोगे wednesday तक",
+  "clean": "app testing Rahul तुम कर लोगे Wednesday तक",
+  "owner": "Rahul",
+  "due": "wednesday तक",
+  "lines": [
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "beta testing के लिए पांच सौ users का target रखें"
+   },
+   {
+    "start": 107,
+    "speaker": "Priya",
+    "text": "हां पांच सौ beta users done"
+   },
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "app testing राहुल तुम कर लोगे wednesday तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "हां कर लूंगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "एक intern hire करना चाहिए क्या social media के लिए"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Rahul to do app testing by Wednesday",
+  "in": 395,
+  "new": 289,
+  "out": 10,
+  "s": 0.28875279426574707
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "question",
+  "q": "एक intern hire करना चाहिए क्या social media के लिए",
+  "clean": "intern hire करना चाहिए क्या social media के लिए",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "app testing राहुल तुम कर लोगे wednesday तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "हां कर लूंगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "एक intern hire करना चाहिए क्या social media के लिए"
+   },
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Should we hire an intern for social media?",
+  "in": 400,
+  "new": 294,
+  "out": 10,
+  "s": 0.28916096687316895
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "decision",
+  "q": "अच्छा एक minute पंद्रह march को तो होली के आस पास है launch बाईस march कर देते हैं",
+  "clean": "15 March को तो होली के आस पास है launch 22 March कर देते हैं",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+   },
+   {
+    "start": 137,
+    "speaker": "Priya",
+    "text": "अच्छा एक minute पंद्रह march को तो होली के आस पास है launch बाईस march कर देते हैं"
+   },
+   {
+    "start": 145,
+    "speaker": "Rahul",
+    "text": "हां बाईस better है"
+   },
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "okay बाईस march"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Holi is near on 15 March, so cancel launch on 22 March",
+  "in": 411,
+  "new": 305,
+  "out": 17,
+  "s": 0.3739278316497803
+ },
+ {
+  "meeting": "practice-exact",
+  "kind": "action",
+  "q": "ठीक है testing मैं कर लेती हूं thursday तक",
+  "clean": "testing मैं कर लेती हूं Thursday तक",
+  "owner": "Priya",
+  "due": "thursday तक",
+  "lines": [
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "okay बाईस march"
+   },
+   {
+    "start": 151,
+    "speaker": "Rahul",
+    "text": "और सुन testing मेरे से wednesday तक नहीं होगा landing page भी है"
+   },
+   {
+    "start": 157,
+    "speaker": "Priya",
+    "text": "ठीक है testing मैं कर लेती हूं thursday तक"
+   },
+   {
+    "start": 163,
+    "speaker": "Neha",
+    "text": "great तो सब clear है"
+   },
+   {
+    "start": 166,
+    "speaker": "Priya",
+    "text": "चलो thanks everyone bye"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "I will do testing by Thursday",
+  "in": 394,
+  "new": 288,
+  "out": 7,
+  "s": 0.2510509490966797
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "decision",
+  "q": "धन तो launch पंद्रह march को होगा",
+  "clean": "धन तो launch 15 March को होगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 22,
+    "speaker": "Rahul",
+    "text": "मेरे हिसाब से पंद्रह march ठीक रहेगा"
+   },
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "हाँ पंद्रह march works for me"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "धन तो launch पंद्रह march को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "lending पेज में बना दूंगा थ्राई दे तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "surfet बजट कितना रखना है eggs का"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Launch on 15 March",
+  "in": 396,
+  "new": 290,
+  "out": 7,
+  "s": 0.2573390007019043
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "action",
+  "q": "lending पेज में बना दूंगा थ्राई दे तक",
+  "clean": "lending पेज में बना दूंगा थ्राई दे तक",
+  "owner": "Rahul",
+  "due": null,
+  "lines": [
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "हाँ पंद्रह march works for me"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "धन तो launch पंद्रह march को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "lending पेज में बना दूंगा थ्राई दे तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "surfet बजट कितना रखना है eggs का"
+   },
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हज़ार इनक है instagram और युद्धियों के लिए"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Give me a \"Lending\" page till Thursday",
+  "in": 400,
+  "new": 294,
+  "out": 11,
+  "s": 0.29891109466552734
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "decision",
+  "q": "okay एक्स budget दो लाख पचास हजार final",
+  "clean": "एक्स budget 2,50,000 final",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हज़ार इनक है instagram और युद्धियों के लिए"
+   },
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है agree"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "okay एक्स budget दो लाख पचास हजार final"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Ex budget is 250,000 final",
+  "in": 394,
+  "new": 288,
+  "out": 9,
+  "s": 0.27434802055358887
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "action",
+  "q": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+  "clean": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+  "owner": "Neha",
+  "due": "अगले शुक्रवार तक",
+  "lines": [
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है agree"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "okay एक्स budget दो लाख पचास हजार final"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम अभी उसमें बहुत काम है यार"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "I'll get the vendor contract signed by next Friday",
+  "in": 402,
+  "new": 296,
+  "out": 11,
+  "s": 0.3006598949432373
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "dropped",
+  "q": "हाँ छोड़ो नेतृत्व अभी नहीं करते",
+  "clean": "रेत रल program launch",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम अभी उसमें बहुत काम है यार"
+   },
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हाँ छोड़ो नेतृत्व अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "okay fine"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Rent program launch",
+  "in": 392,
+  "new": 286,
+  "out": 5,
+  "s": 0.2296288013458252
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "action",
+  "q": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+  "clean": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हाँ छोड़ो नेतृत्व अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "okay fine"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+   },
+   {
+    "start": 98,
+    "speaker": "Neha",
+    "text": "हाँ book ज़रूरी है"
+   },
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "बीता testing के लिए पाँच सौ यूजर्स का target रखें"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Make a list for investors based on customer feedback",
+  "in": 411,
+  "new": 305,
+  "out": 10,
+  "s": 0.2870919704437256
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "decision",
+  "q": "बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+  "clean": "बीता testing के लिए 500 यूजर्स का target रखें",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+   },
+   {
+    "start": 98,
+    "speaker": "Neha",
+    "text": "हाँ book ज़रूरी है"
+   },
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "बीता testing के लिए पाँच सौ यूजर्स का target रखें"
+   },
+   {
+    "start": 107,
+    "speaker": "Priya",
+    "text": "हाँ पाँच सौ बीता यूजर्स दं"
+   },
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Target 500 users for last testing",
+  "in": 403,
+  "new": 297,
+  "out": 8,
+  "s": 0.2642378807067871
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "action",
+  "q": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+  "clean": "टेस्टिंग Rahul तुम कर लोगे वेन जले तक",
+  "owner": "Rahul",
+  "due": null,
+  "lines": [
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "बीता testing के लिए पाँच सौ यूजर्स का target रखें"
+   },
+   {
+    "start": 107,
+    "speaker": "Priya",
+    "text": "हाँ पाँच सौ बीता यूजर्स दं"
+   },
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "हाँ कर लूँगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "एक intern hire करना चाहिए क्या social media के लिए"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Rahul to do testing till he gets burned on? (Probably \"till it burns out\" or something). Let me parse: \"टेस्टिंग Rahul तुम कर लोग",
+  "in": 401,
+  "new": 295,
+  "out": 40,
+  "s": 0.6783580780029297
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "question",
+  "q": "एक intern hire करना चाहिए क्या social media के लिए",
+  "clean": "intern hire करना चाहिए क्या social media के लिए",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "हाँ कर लूँगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "एक intern hire करना चाहिए क्या social media के लिए"
+   },
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Should we hire an intern for social media?",
+  "in": 400,
+  "new": 294,
+  "out": 10,
+  "s": 0.28690576553344727
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "decision",
+  "q": "अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+  "clean": "15 March को तो होली के आसपास है launch 22 March कर देते हैं",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+   },
+   {
+    "start": 137,
+    "speaker": "Priya",
+    "text": "अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं"
+   },
+   {
+    "start": 145,
+    "speaker": "Rahul",
+    "text": "हाँ बाईस better है"
+   },
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "okay बाईस march"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Launch moved to 22 March, because 15 March is Holi",
+  "in": 411,
+  "new": 305,
+  "out": 16,
+  "s": 0.42675209045410156
+ },
+ {
+  "meeting": "practice-akshar",
+  "kind": "action",
+  "q": "ठीक है टेस्टिंग में कर लेती हूँ धर्षा दे तक",
+  "clean": "टेस्टिंग में कर लेती हूँ धर्षा दे तक",
+  "owner": "Priya",
+  "due": null,
+  "lines": [
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "okay बाईस march"
+   },
+   {
+    "start": 151,
+    "speaker": "Rahul",
+    "text": "और सुन testing मेरे से व्यंजलि तक नहीं होगा लंडिंग पेज भी है"
+   },
+   {
+    "start": 157,
+    "speaker": "Priya",
+    "text": "ठीक है टेस्टिंग में कर लेती हूँ धर्षा दे तक"
+   },
+   {
+    "start": 163,
+    "speaker": "Neha",
+    "text": "bread तो सब player है"
+   },
+   {
+    "start": 166,
+    "speaker": "Priya",
+    "text": "चलो thanks everyone bye"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Dharsh? No, test it by Dharsh till... Wait, \"धर्ष\" is Dhrish/Drashta. Let me parse: \"टेस्टिंग में कर",
+  "in": 402,
+  "new": 296,
+  "out": 40,
+  "s": 0.6612720489501953
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "decision",
+  "q": "दंग तो लॉन्च पंद्रह मार्च को होगा",
+  "clean": "दंग तो लॉन्च 15 मार्च को होगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 22,
+    "speaker": "Rahul",
+    "text": "मेरे हिसाब से पंद्रह मार्च ठीक रहेगा"
+   },
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "पंद्रह मार्च वर्क्स"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "दंग तो लॉन्च पंद्रह मार्च को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "लैंडिंग पेज मैप बना दूंगा फ्राइडे तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "परफेक्ट बजट कितना रखना है एड्स का"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Riot will launch on March 15",
+  "in": 401,
+  "new": 295,
+  "out": 9,
+  "s": 0.2865719795227051
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "action",
+  "q": "लैंडिंग पेज मैप बना दूंगा फ्राइडे तक",
+  "clean": "लैंडिंग पेज मैप बना दूंगा फ्राइडे तक",
+  "owner": "Rahul",
+  "due": "फ्राइडे तक",
+  "lines": [
+   {
+    "start": 27,
+    "speaker": "Neha",
+    "text": "पंद्रह मार्च वर्क्स"
+   },
+   {
+    "start": 30,
+    "speaker": "Priya",
+    "text": "दंग तो लॉन्च पंद्रह मार्च को होगा"
+   },
+   {
+    "start": 36,
+    "speaker": "Rahul",
+    "text": "लैंडिंग पेज मैप बना दूंगा फ्राइडे तक"
+   },
+   {
+    "start": 42,
+    "speaker": "Priya",
+    "text": "परफेक्ट बजट कितना रखना है एड्स का"
+   },
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हजार इनक है इंस्टाग्राम और यूट्यूब के लिए"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Make a landing page map by Friday",
+  "in": 403,
+  "new": 297,
+  "out": 8,
+  "s": 0.344498872756958
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "decision",
+  "q": "ओके एड्स बजट दो लाख पचास हजार फाइनल",
+  "clean": "एड्स बजट 2,50,000 फाइनल",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 47,
+    "speaker": "Neha",
+    "text": "दो लाख पचास हजार इनक है इंस्टाग्राम और यूट्यूब के लिए"
+   },
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है एग्री"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "ओके एड्स बजट दो लाख पचास हजार फाइनल"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "वेंडर कॉन्ट्रैक्ट में साइन करवा लूंगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "आइडिया है रेटरल प्रोग्राम भी लॉन्च के साथ कर दें हर रेटरल पे सौ रुपये"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "AIDS budget is 2,50,000 final",
+  "in": 397,
+  "new": 291,
+  "out": 12,
+  "s": 0.38928675651550293
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "action",
+  "q": "वेंडर कॉन्ट्रैक्ट में साइन करवा लूंगी अगले शुक्रवार तक",
+  "clean": "वेंडर कॉन्ट्रैक्ट में साइन करवा लूंगी अगले शुक्रवार तक",
+  "owner": "Neha",
+  "due": "अगले शुक्रवार तक",
+  "lines": [
+   {
+    "start": 54,
+    "speaker": "Rahul",
+    "text": "ठीक है एग्री"
+   },
+   {
+    "start": 56,
+    "speaker": "Priya",
+    "text": "ओके एड्स बजट दो लाख पचास हजार फाइनल"
+   },
+   {
+    "start": 63,
+    "speaker": "Neha",
+    "text": "वेंडर कॉन्ट्रैक्ट में साइन करवा लूंगी अगले शुक्रवार तक"
+   },
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "आइडिया है रेटरल प्रोग्राम भी लॉन्च के साथ कर दें हर रेटरल पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम अभी उसमें बहुत काम है यार"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Sign vendor contract by next Friday",
+  "in": 409,
+  "new": 303,
+  "out": 7,
+  "s": 0.2930939197540283
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "dropped",
+  "q": "हाथ छोड़ो रेथरल अभी नहीं करते",
+  "clean": "रेटरल प्रोग्राम लॉंच हर",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 70,
+    "speaker": "Rahul",
+    "text": "आइडिया है रेटरल प्रोग्राम भी लॉन्च के साथ कर दें हर रेटरल पे सौ रुपये"
+   },
+   {
+    "start": 79,
+    "speaker": "Neha",
+    "text": "हम अभी उसमें बहुत काम है यार"
+   },
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हाथ छोड़ो रेथरल अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "ओके फाइव फाइव फ"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "कस्टमर फीडबैक का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Retal program login page here",
+  "in": 399,
+  "new": 293,
+  "out": 7,
+  "s": 0.2850642204284668
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "action",
+  "q": "कस्टमर फीडबैक का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+  "clean": "कस्टमर फीडबैक का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 83,
+    "speaker": "Priya",
+    "text": "हाथ छोड़ो रेथरल अभी नहीं करते"
+   },
+   {
+    "start": 87,
+    "speaker": "Rahul",
+    "text": "ओके फाइव फाइव फ"
+   },
+   {
+    "start": 90,
+    "speaker": "Priya",
+    "text": "कस्टमर फीडबैक का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+   },
+   {
+    "start": 98,
+    "speaker": "Neha",
+    "text": "वो जरू"
+   },
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "बीता टेस्टिंग के लिए पांच सौ यूजर्स का टारगेट रख"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Make a custom for investors, based on customer feedback",
+  "in": 417,
+  "new": 311,
+  "out": 11,
+  "s": 0.3789193630218506
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "action",
+  "q": "एप टेस्टिंग राहुल तुम कर लोगे बेनजेदे तक",
+  "clean": "एप टेस्टिंग Rahul तुम कर लोगे बेनजेदे तक",
+  "owner": "Rahul",
+  "due": null,
+  "lines": [
+   {
+    "start": 101,
+    "speaker": "Rahul",
+    "text": "बीता टेस्टिंग के लिए पांच सौ यूजर्स का टारगेट रख"
+   },
+   {
+    "start": 107,
+    "speaker": "Priya",
+    "text": "पाँच सौ बीता यूजर्स दंड"
+   },
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "एप टेस्टिंग राहुल तुम कर लोगे बेनजेदे तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "कर लूंगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "इंटर्न हायर करना चाहिए क्या सोशल मीडिया के लिए?"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Rahul to do app testing till next week",
+  "in": 403,
+  "new": 297,
+  "out": 11,
+  "s": 0.47521114349365234
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "question",
+  "q": "इंटर्न हायर करना चाहिए क्या सोशल मीडिया के लिए?",
+  "clean": "इंटर्न हायर करना चाहिए क्या सोशल मीडिया के लिए?",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 111,
+    "speaker": "Priya",
+    "text": "एप टेस्टिंग राहुल तुम कर लोगे बेनजेदे तक"
+   },
+   {
+    "start": 116,
+    "speaker": "Rahul",
+    "text": "कर लूंगा"
+   },
+   {
+    "start": 119,
+    "speaker": "Neha",
+    "text": "इंटर्न हायर करना चाहिए क्या सोशल मीडिया के लिए?"
+   },
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका लीगल टीम स्लो है"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Hire intern for social media?",
+  "in": 408,
+  "new": 302,
+  "out": 7,
+  "s": 0.42864084243774414
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "decision",
+  "q": "अच्छा, एक मिनट पंद्रह मार्च को तो होली के आसपास है, लॉन्च बाईस मार्च कर देते हैं",
+  "clean": "15 मार्च को तो होली के आसपास है, लॉन्च 22 मार्च कर देते हैं",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 124,
+    "speaker": "Priya",
+    "text": "पता नहीं उसके बारे में सोचना पड़ेगा"
+   },
+   {
+    "start": 129,
+    "speaker": "Neha",
+    "text": "विक्रम से भी बात हुई थी वो बोल रहा था कि उनका लीगल टीम स्लो है"
+   },
+   {
+    "start": 137,
+    "speaker": "Priya",
+    "text": "अच्छा, एक मिनट पंद्रह मार्च को तो होली के आसपास है, लॉन्च बाईस मार्च कर देते हैं"
+   },
+   {
+    "start": 145,
+    "speaker": "Rahul",
+    "text": "हाँ, बाइस बेटर है"
+   },
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "ओके बाईस मार्च"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "Launch on March 22, because 15 March is Holi",
+  "in": 417,
+  "new": 311,
+  "out": 15,
+  "s": 0.621737003326416
+ },
+ {
+  "meeting": "practice-nemotron",
+  "kind": "action",
+  "q": "ठीक है टेस्टिंग मैक कर लेती हूं थर्षदे तक",
+  "clean": "टेस्टिंग मैक कर लेती हूं थर्षदे तक",
+  "owner": "Priya",
+  "due": null,
+  "lines": [
+   {
+    "start": 147,
+    "speaker": "Neha",
+    "text": "ओके बाईस मार्च"
+   },
+   {
+    "start": 151,
+    "speaker": "Rahul",
+    "text": "और सुन टेस्टिंग मेरे से वेंजदी तक नहीं होगा लंडिंग पेज भी है"
+   },
+   {
+    "start": 157,
+    "speaker": "Priya",
+    "text": "ठीक है टेस्टिंग मैक कर लेती हूं थर्षदे तक"
+   },
+   {
+    "start": 163,
+    "speaker": "Neha",
+    "text": "ग्रेट तो सब प्लेयर है"
+   },
+   {
+    "start": 166,
+    "speaker": "Priya",
+    "text": "चलो थैंक्स एवरीवन बाय"
+   }
+  ],
+  "at": 2,
+  "real": true,
+  "from": "finder",
+  "title": "I will do testing till Thursday",
+  "in": 402,
+  "new": 296,
+  "out": 9,
+  "s": 0.35010385513305664
+ },
+ {
+  "meeting": "far_054",
+  "kind": "action",
+  "q": "हाँ तो हम भी तो यही भाभी के साथ रहेगी तो अपने आप उसको ज्ञान आएगा कि किसी और के घर जाते अपने सामने अलग",
+  "clean": "हम भी तो यही भाभी के साथ रहेगी तो अपने आप उसको ज्ञान आएगा कि किसी और के घर जाते अपने सामने अलग",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 110.28,
+    "speaker": "Speaker 1",
+    "text": "हाँ तो भाभी"
+   },
+   {
+    "start": 112.74,
+    "speaker": "Speaker 2",
+    "text": "तो वो छोटे छोटे बच्चों को पढ़ा मतलब मेरी बात सुनो। नहीं आप की बात सही हैं पर.."
+   },
+   {
+    "start": 115.1,
+    "speaker": "Speaker 1",
+    "text": "अरे तो भाभी आएगी तो भाभी के साथ... हाँ तो हम भी तो यही भाभी के साथ रहेगी तो अपने आप उसको ज्ञान आएगा कि किसी और के घर जाते अपने सामने अलग"
+   },
+   {
+    "start": 118.54,
+    "speaker": "Speaker 2",
+    "text": "हाँ"
+   },
+   {
+    "start": 124.14,
+    "speaker": "Speaker 2",
+    "text": "बट वो है ना देखो छो छोटे छोटे छोटे"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "I'll know who she is with her sister, that when going to someone's house they stand apart",
+  "in": 431,
+  "new": 325,
+  "out": 21,
+  "s": 0.5787780284881592
+ },
+ {
+  "meeting": "near_077",
+  "kind": "action",
+  "q": "आपको लिंक भेज दूंगा।",
+  "clean": "आपको लिंक भेज दूंगा।",
+  "owner": "Speaker 3",
+  "due": null,
+  "lines": [
+   {
+    "start": 217.8,
+    "speaker": "Speaker 3",
+    "text": "मैंने पांच मिनट में अपने"
+   },
+   {
+    "start": 217.83,
+    "speaker": "Speaker 2",
+    "text": "यार मुझे भी लिंक भेज दो।"
+   },
+   {
+    "start": 221.47,
+    "speaker": "Speaker 3",
+    "text": "ठीक है। आपको लिंक भेज दूंगा।"
+   },
+   {
+    "start": 224.4,
+    "speaker": "Speaker 2",
+    "text": "हाँ"
+   },
+   {
+    "start": 224.42,
+    "speaker": "Speaker 3",
+    "text": "हैप्पी हेयर-लाइन टू यू ।"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "I'll send you a link. (or \"I will send you a link.\") but need to keep within 10 words? The instruction says: \"one line from a Hindi-English meeting",
+  "in": 394,
+  "new": 288,
+  "out": 40,
+  "s": 0.8955600261688232
+ },
+ {
+  "meeting": "near_080",
+  "kind": "action",
+  "q": "जल्दी कवर करूँगा इस बार।",
+  "clean": "जल्दी कवर करूँगा इस बार।",
+  "owner": "Speaker 1",
+  "due": null,
+  "lines": [
+   {
+    "start": 126.4,
+    "speaker": "Speaker 3",
+    "text": "हाँ वो रेलवे स्टेशन के साथ। ट्रेन के साथ एक सीन था उसमें भी वही सेम वाटर-फॉल है।"
+   },
+   {
+    "start": 132.69,
+    "speaker": "Speaker 1",
+    "text": "बढ़िया बढ़िया फिर तो। फिर तो एक बार जाना बनता है।"
+   },
+   {
+    "start": 136.95,
+    "speaker": "Speaker 1",
+    "text": "जल्दी कवर करूँगा इस बार। इस बार वाले ट्र...अ... उसमें तो नहीं है प्लान में।"
+   },
+   {
+    "start": 141.2,
+    "speaker": "Speaker 1",
+    "text": "नेक्स्ट टाइम फिर कभी अगर जब जाऊँगा तो उस।"
+   },
+   {
+    "start": 144.05,
+    "speaker": "Speaker 1",
+    "text": "अगर खुद की गाड़ी से जाओ तो थोड़ा सा इज़ी रहेगा करके वहीं बस वगैरह से जाते हैं करके या फिर फ्लाइट वगैरह से तो वहाँ से तो फिर बहुत मुश्किल है।"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "I'll cover quickly this time.",
+  "in": 396,
+  "new": 290,
+  "out": 8,
+  "s": 0.3365468978881836
+ },
+ {
+  "meeting": "wild_033",
+  "kind": "action",
+  "q": "आई थिंक विशू विशू ने काफी मन बना लिया था कि उनको राइटिंग करनी है और उन्होंने ही काफी पुश भी किया मुझे कि कर लेते हैं।",
+  "clean": "आई थिंक विशू विशू ने काफी मन बना लिया था कि उनको राइटिंग करनी है और उन्होंने ही काफी पुश भी किया मुझे कि कर लेते हैं।",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 135.87,
+    "speaker": "Speaker C",
+    "text": "बारह तेरह साल हो गए साथ में ही हैं।"
+   },
+   {
+    "start": 138.33,
+    "speaker": "Speaker A",
+    "text": "उसी समय तय कर लिया था कि पढ़ा मतलब इस दिशा में नहीं जाना है"
+   },
+   {
+    "start": 142.45,
+    "speaker": "Speaker C",
+    "text": "आई थिंक विशू विशू ने काफी मन बना लिया था कि उनको राइटिंग करनी है और उन्होंने ही काफी पुश भी किया मुझे कि कर लेते हैं। एंड मेरा हां सब फ्लो के साथ ही था। मेरे मेरे दिमाग में कुछ भी नहीं था कि एक्टिंग करनी है या मुझे इंजीनियरिंग करनी है। बहुत मतलब सॉर्टेड नहीं रहा मैं अपने दिमाग में कि क्या करना है।"
+   },
+   {
+    "start": 159.27,
+    "speaker": "Speaker D",
+    "text": "कॉलेज में भी सबको भरोसा था कि और स्पेसिफिकली मुझे तो था ही कि ये अच्छा एक्टर है और हमेशा वो कैलकुलेटेड रिस्क वाला था कि आके ट्राई कर ले दो तीन साल देख ले इफ नॉट तो एटलीस्ट एक है ही कि यू हैव अ डिग्री तो यू कैन गो बैक टू अ जॉब ।"
+   },
+   {
+    "start": 174.21,
+    "speaker": "Speaker A",
+    "text": "यू नो जितेंद्र आपकी फैन फॉलोइंग बहुत अच्छी खासी बढ़ गई है। फीमेल फैन फॉलोइंग बहुत बढ़ गई है। कितने रिश्ते प्रपोजल्स आते रहते हैं आपको?"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "Vishu Vishu convinced himself he has to write and pushed me to do it too.",
+  "in": 447,
+  "new": 341,
+  "out": 19,
+  "s": 0.5320818424224854
+ },
+ {
+  "meeting": "wild_033",
+  "kind": "action",
+  "q": "मैसेजेस आते हैं तो मैं ठीक से एक स्माइल के साथ रिस्पॉन्ड कर देता हूँ थैंकयू बोल देता हूँ दैट्स इट ।",
+  "clean": "मैसेजेस आते हैं तो मैं ठीक से एक स्माइल के साथ रिस्पॉन्ड कर देता हूँ थैंकयू बोल देता हूँ दैट्स इट ।",
+  "owner": "Speaker C",
+  "due": null,
+  "lines": [
+   {
+    "start": 192.07,
+    "speaker": "Speaker C",
+    "text": "बहुत बहुत अच्छा रिस्पॉन्स मिलता है यार मतलब जब भी कोई चीज़ नहीं आती है तो वो लोग जिस तरीके से प्यार देते हैं लंबे लंबे मैसेजेस लिखते हैं हर हर टाइम जब भी मेरा कुछ भी बाहर आता है तो मतलब आई एम रियली थैंकफुल कि उन लोगों को वो चीज़ें पसंद आई जो काम मैं करना चाह रहा था वो हुआ।"
+   },
+   {
+    "start": 208.75,
+    "speaker": "Speaker A",
+    "text": "पर फीमेल फैन फॉलोइंग को कैसे हैंडल करते हैं"
+   },
+   {
+    "start": 210.93,
+    "speaker": "Speaker C",
+    "text": "मैसेजेस आते हैं तो मैं ठीक से एक स्माइल के साथ रिस्पॉन्ड कर देता हूँ थैंकयू बोल देता हूँ दैट्स इट ।"
+   },
+   {
+    "start": 216.71,
+    "speaker": "Speaker A",
+    "text": "यू नो ये फिल्म जादूगर के ऊपर भी है और मुझे ग्लिम्स में ना के लाल जादू वाला की थोड़ी थोड़ी झलकी नजर आई क्या उनसे भी इंस्पिरेशन थी कहीं ना कहीं?"
+   },
+   {
+    "start": 223.47,
+    "speaker": "Speaker D",
+    "text": "पीसी सर का पीसी सर का जूनियर से सारे मैजिशियंस इतने इंस्पायर्ड हैं कि वो एक टिपिकल गेटअप है कोई भी इंडियन मैजिशियन का अगर आप देखेंगे स्पेशली स्मॉल टाउंस में ना वो बहुत टिपिकल एक लुक है हर किसी का।"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "I reply with a smile if messages come, thank you! (Thankyou Buddy)",
+  "in": 436,
+  "new": 330,
+  "out": 19,
+  "s": 0.8970279693603516
+ },
+ {
+  "meeting": "wild_039",
+  "kind": "action",
+  "q": "आपकी सैलरी कितनी है और कौन से डिपार्टमेंट में है?",
+  "clean": "आपकी सैलरी कितनी है और कौन से डिपार्टमेंट में है?",
+  "owner": null,
+  "due": null,
+  "lines": [
+   {
+    "start": 8.19,
+    "speaker": "Speaker D",
+    "text": "बोलियां लगती है। गवर्नमेंट ऑफिसर जो होते हैं लड़के मैंने तो सुना भी है देखा भी है कि रेट लगता है कि अगर कोई बड़ा ऑफिसर है।"
+   },
+   {
+    "start": 17.03,
+    "speaker": "Speaker D",
+    "text": "तो करोड़ों रुपये की दहेज की डिमांड की जाती है। टीके होते हैं बिहार वगैरह में आप अगर देखेंगे तो वहां पर टीका होता है शायद। और कुछ कुछ नाम हैं इनके लेकिन होता है हां दहेज का मुद्दा तो है।"
+   },
+   {
+    "start": 27.09,
+    "speaker": "Speaker C",
+    "text": "होता है। हां, दहेज का मुद्दा तो है। शायद बॉडी , पर्सनालिटी , सकल, सूरत किसी की जरूरत नहीं है। आपकी सैलरी कितनी है और कौन से डिपार्टमेंट में है? मेरा एक ब्रदर है।"
+   },
+   {
+    "start": 32.07,
+    "speaker": "Speaker D",
+    "text": "कुछ भी नहीं।"
+   },
+   {
+    "start": 40.73,
+    "speaker": "Speaker C",
+    "text": "कुछ दिन पहले ही हुई है, अच्छा दलीज मिला है।"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "What is my salary and which departments are they in?",
+  "in": 410,
+  "new": 304,
+  "out": 11,
+  "s": 0.6261920928955078
+ },
+ {
+  "meeting": "wild_039",
+  "kind": "action",
+  "q": "जी जी मुझे लगता है कि यू नो ये एक ऐसी फिल्म है जो आज आज का जो हिंदुस्तान है जो इंडिया है जो यूथ है ये उनके बारे में है उनकी कहानी है उनके फैमिली में जो चलता है वो अलग है उन उससे बट उन्हें भी उस सोसाइटी में रहना है",
+  "clean": "जी जी मुझे लगता है कि यू नो ये एक ऐसी फिल्म है जो आज आज का जो हिंदुस्तान है जो इंडिया है जो यूथ है ये उनके बारे में है उनकी कहानी है उनके फैमिली में जो चलता है वो अलग है उन उससे बट उन्हें भी उस सोसाइटी में रहना है",
+  "owner": null,
+  "due": "आज आज",
+  "lines": [
+   {
+    "start": 136.19,
+    "speaker": "Speaker D",
+    "text": "ऐसे छोटे छोटे और भी बहुत सारे सोशल इश्यूज आपको देखने को मिलेंगे हमारे फिल्म में"
+   },
+   {
+    "start": 141.67,
+    "speaker": "Speaker A",
+    "text": "मैंने कई डायलॉग्स भी सुने थे और मैंने ट्रेलर भी देखा है। मैं खुद काफी एक्साइटेड हूं इस प्रोजेक्ट के लिए। बट आप अपने फैंस के लिए क्या एक वो है जो मैसेज आप चाहते हैं कि फिल्म्स के थ्रू जाए आपके फैंस को?"
+   },
+   {
+    "start": 153.83,
+    "speaker": "Speaker B",
+    "text": "जी जी मुझे लगता है कि यू नो ये एक ऐसी फिल्म है जो आज आज का जो हिंदुस्तान है जो इंडिया है जो यूथ है ये उनके बारे में है उनकी कहानी है उनके फैमिली में जो चलता है वो अलग है उन उससे बट उन्हें भी उस सोसाइटी में रहना है"
+   },
+   {
+    "start": 172.95,
+    "speaker": "Speaker A",
+    "text": "जी"
+   },
+   {
+    "start": 173.19,
+    "speaker": "Speaker B",
+    "text": "तो ये दो किरदार ऐसे हैं जो आज के हैं पर वो फिर भी वो जो पुराने इंडिया के रहने वाले हैं। तो हाउ दे ब्रेक इट बट वो मतलब झगड़ के नहीं तोड़ पा रहे।"
+   }
+  ],
+  "at": 2,
+  "real": false,
+  "from": "finder",
+  "title": "I think \"GG\" is a film about U, about India, youth, family story. They must stay in that society.",
+  "in": 500,
+  "new": 394,
+  "out": 26,
+  "s": 0.8296220302581787
+ }
+]

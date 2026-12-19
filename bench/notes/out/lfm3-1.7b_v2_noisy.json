@@ -1,0 +1,344 @@
+{
+ "stats": {
+  "secs": 39.4,
+  "prompt_tok": 1641,
+  "out_tok": 2729,
+  "prompt_tps": 2563,
+  "out_tps": 70.4,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "ts": "00:03",
+   "q": "hi i am priya में product देखती हूँ",
+   "t": "question",
+   "about": "introduction",
+   "text": "Hi I am Priya, looking at a product.",
+   "owner": "Priya",
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:08",
+   "q": "मैं राहुल engineering से",
+   "t": "question",
+   "about": "introduction",
+   "text": "I am Rahul from engineering.",
+   "owner": "Rahul",
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:11",
+   "q": "और मैं निहार मार्केटिंग और वेंदर्श",
+   "t": "question",
+   "about": "introduction",
+   "text": "And I am Neha from marketing and venture.",
+   "owner": "Neha",
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:16",
+   "q": "आज launch का planned final करना है पहले date",
+   "t": "decision",
+   "about": "launch date planning",
+   "text": "Today the launch needs a final date.",
+   "owner": null,
+   "due": "पहले date",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:22",
+   "q": "मेरे हिसाब से पंद्रह march ठीक रहेगा",
+   "t": "action",
+   "about": "launch month",
+   "text": "In my view, 15th March is fine.",
+   "owner": "Rahul",
+   "due": "मार्च ठीक रहेगा",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:27",
+   "q": "हाँ पंद्रह march works for me",
+   "t": "decision",
+   "about": "launch month",
+   "text": "Yes, 15th March works for me.",
+   "owner": "Neha",
+   "due": "मार्च works",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:30",
+   "q": "धन तो launch पंद्रह march को होगा",
+   "t": "decision",
+   "about": "launch month",
+   "text": "Definitely, the launch will be on 15th March.",
+   "owner": null,
+   "due": "पंद्रह march",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:36",
+   "q": "lending पेज में बना दूंगा थ्राई दे तक",
+   "t": "action",
+   "about": "lending page deadline",
+   "text": "I will make the lending page by this Thursday.",
+   "owner": "Rahul",
+   "due": "थ्राई दे तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:42",
+   "q": "surfet बजट कितना रखना है eggs का",
+   "t": "question",
+   "about": "budget for surfet/eggs",
+   "text": "How much budget should be kept for surfet and eggs?",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:47",
+   "q": "दो लाख पचास हज़ार इनक है instagram और युद्धियों के लिए",
+   "t": "action",
+   "about": "instagram budget",
+   "text": "Two lakh pachis is for Instagram and Yuddhi.",
+   "owner": null,
+   "due": "इनक्स बजट",
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:54",
+   "q": "ठीक है agree",
+   "t": "decision",
+   "about": "budget agreement",
+   "text": "Okay, agreed.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "00:56",
+   "q": "okay एक्स budget दो लाख पचास हजार final",
+   "t": "decision",
+   "about": "budget",
+   "text": "Okay, the ex-budget is 2 lakh pachis final.",
+   "owner": null,
+   "due": "एक्स budget",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:03",
+   "q": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+   "t": "action",
+   "about": "vender contract",
+   "text": "I will sign the Vender contract by next Friday.",
+   "owner": "Neha",
+   "due": "अगले शुक्रवार तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:10",
+   "q": "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये",
+   "t": "dropped",
+   "about": "extra program",
+   "text": "An idea is to do the Red Rall program with launch at 100 rupees per day.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:19",
+   "q": "हम अभी उसमें बहुत काम है यार",
+   "t": "question",
+   "about": "extra program concern",
+   "text": "We have a lot of work in it right now.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:23",
+   "q": "हाँ छोड़ो नेतृत्व अभी नहीं करते",
+   "t": "dropped",
+   "about": "leadership decision",
+   "text": "Yes, let's not do leadership now.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:27",
+   "q": "okay fine",
+   "t": "question",
+   "about": "agreement",
+   "text": "Okay fine.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:30",
+   "q": "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा",
+   "t": "action",
+   "about": "customer feedback",
+   "text": "Customer feedback is needed for investors, someone will make it.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:38",
+   "q": "हाँ book ज़रूरी है",
+   "t": "decision",
+   "about": "book requirement",
+   "text": "Yes, the book is necessary.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:41",
+   "q": "बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+   "t": "action",
+   "about": "testing target",
+   "text": "For past testing, keep a target of 500 users.",
+   "owner": null,
+   "due": "पाँच सौ यूजर्स",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:47",
+   "q": "हाँ पाँच सौ बीता यूजर्स दं",
+   "t": "decision",
+   "about": "testing target",
+   "text": "Yes, 500 past users.",
+   "owner": null,
+   "due": "पाँच सौ बीता यूजर्स",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:51",
+   "q": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+   "t": "action",
+   "about": "testing deadline",
+   "text": "One testing, Rahul will do it till when?",
+   "owner": "Rahul",
+   "due": "वेन जले तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:56",
+   "q": "हाँ कर लूँगा",
+   "t": "action",
+   "about": "testing deadline",
+   "text": "Yes, I will do it.",
+   "owner": "Rahul",
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "01:59",
+   "q": "एक intern hire करना चाहिए क्या social media के लिए",
+   "t": "action",
+   "about": "intern hire",
+   "text": "An intern should be hired for social media.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:04",
+   "q": "पता नहीं उसके बारे में सोचना पड़ेगा",
+   "t": "dropped",
+   "about": "intern hire idea",
+   "text": "It's not about whether to think about intern hire.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:09",
+   "q": "बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है",
+   "t": "question",
+   "about": "legal team speed",
+   "text": "There was also talk about their legal team being slow.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:17",
+   "q": "अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+   "t": "decision",
+   "about": "launch date alternative",
+   "text": "Good, 15th March is around Holi, so launch on 22nd March.",
+   "owner": null,
+   "due": "बाईस march",
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:25",
+   "q": "हाँ बाईस better है",
+   "t": "decision",
+   "about": "launch date alternative",
+   "text": "Yes, 22nd March is better.",
+   "owner": null,
+   "due": "बाईस march",
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:27",
+   "q": "okay बाईस march",
+   "t": "decision",
+   "about": "launch date alternative",
+   "text": "Okay, 22nd March.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:31",
+   "q": "और सुन testing मेरे से व्यंजलि तक नहीं होगा लंडिंग पेज भी है",
+   "t": "question",
+   "about": "testing deadline",
+   "text": "And testing won't reach me until London page too.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:37",
+   "q": "ठीक है टेस्टिंग में कर लेती हूँ धर्षा दे तक",
+   "t": "action",
+   "about": "testing deadline",
+   "text": "Okay, I will do testing till when? Dharisha.",
+   "owner": "Neha",
+   "due": "धर्षा दे तक",
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:43",
+   "q": "bread तो सब player है",
+   "t": "question",
+   "about": "player/marketing",
+   "text": "Bread is for all players.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  },
+  {
+   "ts": "02:46",
+   "q": "चलो thanks everyone bye",
+   "t": "question",
+   "about": "closing",
+   "text": "Let's thank everyone and say goodbye.",
+   "owner": null,
+   "due": null,
+   "_quote": "ok"
+  }
+ ],
+ "raw": null
+}

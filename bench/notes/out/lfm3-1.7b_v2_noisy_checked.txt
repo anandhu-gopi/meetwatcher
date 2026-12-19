@@ -1,0 +1,69 @@
+  question introduction: replaces "Hi I am Priya, looking at a product."
+  question introduction: owner Neha->Open; replaces "I am Rahul from engineering."
+  decision launch date planning: CHECK due "पहले date" not readable as a date
+  action launch month: owner Rahul->Open
+  decision launch month: owner Neha->Open
+  decision launch month: replaces "Yes, 15th March works for me."
+  action lending page deadline: CHECK missing ['THU']; CHECK due "थ्राई दे तक" not readable as a date
+  action instagram budget: CHECK due "इनक्स बजट" not readable as a date
+  decision budget: CHECK missing ['200000']; CHECK due "एक्स budget" not readable as a date
+  action testing deadline: CHECK due "वेन जले तक" not readable as a date
+  action testing deadline: replaces "One testing, Rahul will do it till when?"
+  decision launch date alternative: replaces "Good, 15th March is around Holi, so launch on 22nd March."
+  decision launch date alternative: replaces "Yes, 22nd March is better."
+  action testing deadline: CHECK due "धर्षा दे तक" not readable as a date; owner Neha->Open; replaces "Yes, I will do it."
+TODO
+  [Open] In my view, 15th March is fine. (due मार्च ठीक रहेगा) 00:22
+  [Rahul] I will make the lending page by this Thursday. (due थ्राई दे तक) 00:36
+  [Open] Two lakh pachis is for Instagram and Yuddhi. (due इनक्स बजट) 00:47
+  [Neha] I will sign the Vender contract by next Friday. (due अगले शुक्रवार तक) 01:03
+  [Open] Customer feedback is needed for investors, someone will make it. (due -) 01:30
+  [Open] For past testing, keep a target of 500 users. (due पाँच सौ यूजर्स) 01:41
+  [Open] An intern should be hired for social media. (due -) 01:59
+  [Open] Okay, I will do testing till when? Dharisha. (due धर्षा दे तक) 02:37
+SUMMARY
+  * Today the launch needs a final date.
+  * Definitely, the launch will be on 15th March.
+  * Okay, agreed.
+  * Okay, the ex-budget is 2 lakh pachis final.
+  * Yes, the book is necessary.
+  * Yes, 500 past users.
+  * Okay, 22nd March.
+  * Considered but dropped: extra program
+  * Considered but dropped: leadership decision
+  * Considered but dropped: intern hire idea
+  * Still open: And I am Neha from marketing and venture.
+  * Still open: How much budget should be kept for surfet and eggs?
+  * Still open: We have a lot of work in it right now.
+  * Still open: Okay fine.
+  * Still open: There was also talk about their legal team being slow.
+  * Still open: And testing won't reach me until London page too.
+  * Still open: Bread is for all players.
+  * Still open: Let's thank everyone and say goodbye.
+TIMELINE
+  00:11 introduction (question)
+  00:16 launch date planning (decision)
+  00:22 launch month (action)
+  00:30 launch month (decision)
+  00:36 lending page deadline (action)
+  00:42 budget for surfet/eggs (question)
+  00:47 instagram budget (action)
+  00:54 budget agreement (decision)
+  00:56 budget (decision)
+  01:03 vender contract (action)
+  01:10 extra program (dropped)
+  01:19 extra program concern (question)
+  01:23 leadership decision (dropped)
+  01:27 agreement (question)
+  01:30 customer feedback (action)
+  01:38 book requirement (decision)
+  01:41 testing target (action)
+  01:47 testing target (decision)
+  01:59 intern hire (action)
+  02:04 intern hire idea (dropped)
+  02:09 legal team speed (question)
+  02:27 launch date alternative (decision)
+  02:31 testing deadline (question)
+  02:37 testing deadline (action)
+  02:43 player/marketing (question)
+  02:46 closing (question)

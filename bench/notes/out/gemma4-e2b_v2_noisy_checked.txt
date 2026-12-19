@@ -1,0 +1,54 @@
+  decision launch date: replaces "March 15th is fine according to Rahul."
+  action lending page: CHECK missing ['KAL']; due "कल तक" was not said -> none
+  dropped referral program: replaces "An idea to run a referral program with one hundred rupees on every referral was proposed."
+  action testing: CHECK missing ['KAL']; CHECK due "वेन जले तक" not readable as a date
+  question intern hire: replaces "Should we hire an intern for social media?"
+  decision launch date: replaces "The launch will be on March 15th."
+  decision launch date: replaces "Since March 15th is around Holi, let's do March 22nd."
+  decision launch date: replaces "March 22nd is better."
+  action testing: CHECK missing ['KAL']; CHECK due "धर्षा दे तक" not readable as a date; replaces "Rahul, you will do the testing by tomorrow."
+TODO
+  [Open] The final launch date needs to be decided today. (due -) 00:16
+  [Rahul] I will create the lending page by tomorrow. (due -) 00:36
+  [Neha] I will get the vendor contract signed by next Friday. (due अगले शुक्रवार तक) 01:03
+  [Open] Someone should create a customer feedback for investors. (due -) 01:30
+  [Open] Keep the target of five hundred beta users for testing. (due -) 01:41
+  [Priya] I will do the testing by tomorrow. (due धर्षा दे तक) 02:37
+SUMMARY
+  * Agreed on the Instagram budget.
+  * The ad budget is finalized at two lakh fifty thousand.
+  * Five hundred beta users is the target.
+  * Rahul will do it.
+  * The launch is March 22nd.
+  * Testing will not be from me to Vyanjali because there is a landing page.
+  * Meeting ends.
+  * The budget for Instagram and ads is two lakh fifty thousand.
+  * The book is necessary.
+  * Bikram mentioned that their legal team is slow.
+  * Bread is all players.
+  * Considered but dropped: referral program
+  * Considered but dropped: leadership
+  * Still open: What should be the budget for eggs?
+  * Still open: We will have to think about it.
+TIMELINE
+  00:16 final launch date (action)
+  00:36 lending page (action)
+  00:42 budget amount (question)
+  00:47 instagram budget (point)
+  00:54 instagram budget (decision)
+  00:56 ad budget (decision)
+  01:03 vendor contract (action)
+  01:19 referral program (dropped)
+  01:23 leadership (dropped)
+  01:30 customer feedback (action)
+  01:38 book requirement (point)
+  01:41 beta testing target (action)
+  01:47 beta testing target (decision)
+  01:56 testing (decision)
+  02:04 intern hire (question)
+  02:09 legal team (point)
+  02:27 launch date (decision)
+  02:31 testing responsibility (decision)
+  02:37 testing (action)
+  02:43 player status (point)
+  02:46 meeting end (decision)

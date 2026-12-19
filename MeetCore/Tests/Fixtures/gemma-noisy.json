@@ -1,0 +1,225 @@
+{
+ "lines": [
+  [
+   "00:03",
+   "Priya",
+   "hi i am priya में product देखती हूँ"
+  ],
+  [
+   "00:08",
+   "Rahul",
+   "मैं राहुल engineering से"
+  ],
+  [
+   "00:11",
+   "Neha",
+   "और मैं निहार मार्केटिंग और वेंदर्श"
+  ],
+  [
+   "00:16",
+   "Priya",
+   "आज launch का planned final करना है पहले date"
+  ],
+  [
+   "00:22",
+   "Rahul",
+   "मेरे हिसाब से पंद्रह march ठीक रहेगा"
+  ],
+  [
+   "00:27",
+   "Neha",
+   "हाँ पंद्रह march works for me"
+  ],
+  [
+   "00:30",
+   "Priya",
+   "धन तो launch पंद्रह march को होगा"
+  ],
+  [
+   "00:36",
+   "Rahul",
+   "lending पेज में बना दूंगा थ्राई दे तक"
+  ],
+  [
+   "00:42",
+   "Priya",
+   "surfet बजट कितना रखना है eggs का"
+  ],
+  [
+   "00:47",
+   "Neha",
+   "दो लाख पचास हज़ार इनक है instagram और युद्धियों के लिए"
+  ],
+  [
+   "00:54",
+   "Rahul",
+   "ठीक है agree"
+  ],
+  [
+   "00:56",
+   "Priya",
+   "okay एक्स budget दो लाख पचास हजार final"
+  ],
+  [
+   "01:03",
+   "Neha",
+   "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक"
+  ],
+  [
+   "01:10",
+   "Rahul",
+   "एक idea है रेत रल program भी launch के साथ करने हर रेत रल पे सौ रुपये"
+  ],
+  [
+   "01:19",
+   "Neha",
+   "हम अभी उसमें बहुत काम है यार"
+  ],
+  [
+   "01:23",
+   "Priya",
+   "हाँ छोड़ो नेतृत्व अभी नहीं करते"
+  ],
+  [
+   "01:27",
+   "Rahul",
+   "okay fine"
+  ],
+  [
+   "01:30",
+   "Priya",
+   "customer feedback का एक देख भी चाहिए इन्वेस्टर्स के लिए कोई बना देगा"
+  ],
+  [
+   "01:38",
+   "Neha",
+   "हाँ book ज़रूरी है"
+  ],
+  [
+   "01:41",
+   "Rahul",
+   "बीता testing के लिए पाँच सौ यूजर्स का target रखें"
+  ],
+  [
+   "01:47",
+   "Priya",
+   "हाँ पाँच सौ बीता यूजर्स दं"
+  ],
+  [
+   "01:51",
+   "Priya",
+   "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक"
+  ],
+  [
+   "01:56",
+   "Rahul",
+   "हाँ कर लूँगा"
+  ],
+  [
+   "01:59",
+   "Neha",
+   "एक intern hire करना चाहिए क्या social media के लिए"
+  ],
+  [
+   "02:04",
+   "Priya",
+   "पता नहीं उसके बारे में सोचना पड़ेगा"
+  ],
+  [
+   "02:09",
+   "Neha",
+   "बिक्रम से भी बात हुई थी वो बोल रहा था कि उनका legal team slow है"
+  ],
+  [
+   "02:17",
+   "Priya",
+   "अच्छा एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं"
+  ],
+  [
+   "02:25",
+   "Rahul",
+   "हाँ बाईस better है"
+  ],
+  [
+   "02:27",
+   "Neha",
+   "okay बाईस march"
+  ],
+  [
+   "02:31",
+   "Rahul",
+   "और सुन testing मेरे से व्यंजलि तक नहीं होगा लंडिंग पेज भी है"
+  ],
+  [
+   "02:37",
+   "Priya",
+   "ठीक है टेस्टिंग में कर लेती हूँ धर्षा दे तक"
+  ],
+  [
+   "02:43",
+   "Neha",
+   "bread तो सब player है"
+  ],
+  [
+   "02:46",
+   "Priya",
+   "चलो thanks everyone bye"
+  ]
+ ],
+ "items": [
+  {
+   "t": "decision",
+   "about": "Launch Date",
+   "text": "The launch date was finalized as March 22nd.",
+   "owner": null,
+   "due": null,
+   "q": "पंद्रह march ठीक रहेगा",
+   "ts": "00:22"
+  },
+  {
+   "t": "decision",
+   "about": "Budget Finalization",
+   "text": "The budget for Instagram and YouTube is finalized at two lakh fifty thousand.",
+   "owner": null,
+   "due": null,
+   "q": "एक्स budget दो लाख पचास हजार final",
+   "ts": "00:56"
+  },
+  {
+   "t": "action",
+   "about": "Contract Signing",
+   "text": "Neha will get the vendor contract signed by next Friday.",
+   "owner": "Neha",
+   "due": "next Friday",
+   "q": "वेंदर contract mic sign करवा लूँगी अगले शुक्रवार तक",
+   "ts": "01:03"
+  },
+  {
+   "t": "action",
+   "about": "Testing Target",
+   "text": "The testing target is set at five hundred users.",
+   "owner": null,
+   "due": null,
+   "q": "बीता testing के लिए पाँच सौ यूजर्स का target रखें",
+   "ts": "01:41"
+  },
+  {
+   "t": "action",
+   "about": "Testing Execution",
+   "text": "Rahul will handle the testing up to January.",
+   "owner": "Rahul",
+   "due": "January",
+   "q": "एक टेस्टिंग राहुल तुम कर लोगे वेन जले तक",
+   "ts": "01:51"
+  },
+  {
+   "t": "decision",
+   "about": "Launch Date Change",
+   "text": "The launch date was changed to March 22nd.",
+   "owner": null,
+   "due": null,
+   "q": "एक minute पंद्रह march को तो होली के आसपास है launch बाईस march कर देते हैं",
+   "ts": "02:17"
+  }
+ ]
+}

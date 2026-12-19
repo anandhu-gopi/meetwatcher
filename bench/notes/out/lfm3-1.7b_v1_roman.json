@@ -1,0 +1,194 @@
+{
+ "stats": {
+  "secs": 21.0,
+  "prompt_tok": 949,
+  "out_tok": 1335,
+  "prompt_tps": 1453,
+  "out_tps": 65.8,
+  "finish": "stop",
+  "reasoning_chars": 0
+ },
+ "items": [
+  {
+   "t": "decision",
+   "about": "Launch date",
+   "text": "Aaj launch ka plan final karna hai. Pehle date.",
+   "owner": null,
+   "due": "15 March",
+   "q": "",
+   "ts": "00:16",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Launch page deadline",
+   "text": "Landing page main bana dunga, Friday tak.",
+   "owner": null,
+   "due": "Friday",
+   "q": "",
+   "ts": "00:36",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Ads budget",
+   "text": "Budget kitna rakhna hai ads ka? Do lakh pachaas hazaar enough hai, Instagram aur YouTube ke liye.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "00:47",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Vendor contract deadline",
+   "text": "Vendor contract main sign karwa lungi, agle shukravaar tak.",
+   "owner": null,
+   "due": "agle shukravaar tak",
+   "q": "",
+   "ts": "01:03",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Referral program",
+   "text": "Referral program bhi launch ke saath kar dein? Har referral pe 100 rupaye.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "01:10",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "dropped",
+   "about": "Referral program",
+   "text": "Hmm, abhi usme bahut kaam hai yaar.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "01:19",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Customer feedback deck",
+   "text": "Customer feedback ka ek deck bhi chahiye investors ke liye, koi bana dega.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "01:30",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Beta testing target",
+   "text": "Beta testing ke liye 500 users ka target rakhein?",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "01:41",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "App testing",
+   "text": "App testing Rahul tum kar loge? Wednesday tak?",
+   "owner": null,
+   "due": "Wednesday tak",
+   "q": "",
+   "ts": "01:51",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Testing start date",
+   "text": "Testing main kar leti hoon, Thursday tak.",
+   "owner": null,
+   "due": "Thursday tak",
+   "q": "",
+   "ts": "02:37",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Holiday timing",
+   "text": "Acha ek minute, 15 March ko toh Holi ke aas paas hai. Launch 22 March kar dete hain.",
+   "owner": null,
+   "due": "22 March",
+   "q": "",
+   "ts": "02:17",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Launch date change",
+   "text": "Haan 22 better hai.",
+   "owner": null,
+   "due": "22 March",
+   "q": "",
+   "ts": "02:25",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Vikram's legal team status",
+   "text": "Vikram se bhi baat hui thi, woh bol raha tha ki unka legal team slow hai.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "02:09",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Launch date final",
+   "text": "Launch 22 March kar dete hain.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "02:27",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Testing deadline correction",
+   "text": "Testing mere se Wednesday tak nahi hoga, landing page bhi hai.",
+   "owner": null,
+   "due": "Thursday tak (testing main kar leti hoon)",
+   "q": "",
+   "ts": "02:31",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "action",
+   "about": "Landing page deadline",
+   "text": "Landing page bhi hai.",
+   "owner": null,
+   "due": "Friday tak (from Rahul earlier)",
+   "q": "",
+   "ts": "02:31",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Investor deck",
+   "text": "Sun, testing mere se Wednesday tak nahi hoga... investors ke liye customer feedback ka ek deck bhi chahiye.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "02:43",
+   "_quote": "EMPTY"
+  },
+  {
+   "t": "decision",
+   "about": "Priya's name/intro",
+   "text": "Chalo, thanks everyone, bye.",
+   "owner": null,
+   "due": "null",
+   "q": "",
+   "ts": "02:46",
+   "_quote": "EMPTY"
+  }
+ ],
+ "raw": null
+}

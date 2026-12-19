@@ -1,0 +1,58 @@
+  action launch date Rahul's way: owner Rahul->Open
+  question ads budget amount: ts 00:47->00:42
+  action customer feedback deck: owner Priya->Open
+  decision launch date confirmation: replaces "Launch will be on 15 March."
+  action app testing deadline: replaces "Rahul, do app tests by Wednesday?"
+TODO
+  [Open] Launch on 15 March according to me. (due 15 March) 00:22
+  [Rahul] I will make the landing page by Friday. (due Friday) 00:36
+  [Open] Agreed to the ads budget. (due -) 00:54
+  [Neha] Sign the vendor contract by end of all stakeholders. (due agle shukravaar tak) 01:03
+  [Open] Add a referral program with 100 rupees per referral. (due -) 01:10
+  [Open] Drop the referral program. (due -) 01:23
+  [Open] Need a customer feedback deck for investors, I'll make it. (due -) 01:30
+  [Open] Target 500 users for beta testing. (due -) 01:41
+  [Rahul] Yes, I will do app testing. (due -) 01:56
+  [Open] I don't know, we'll find out about it. (due -) 02:04
+  [Open] Testing from me won't be until Wednesday, also landing page. (due Wednesday) 02:31
+  [Priya] I will do app testing by Thursday. (due Thursday) 02:37
+SUMMARY
+  * Finalize the launch plan first, then date.
+  * Fine, no referral program.
+  * Customer feedback deck is essential for investors.
+  * Yes, 500 beta users. Done.
+  * 15 March is already past Holi. Launch on 22 March.
+  * 22 March is better.
+  * Okay, launch on 22 March.
+  * Everything is clear now.
+  * Let's start, thanks everyone, bye.
+  * Considered but dropped: referral program idea
+  * Still open: How much budget for ads?
+  * Still open: Do we need an intern for social media?
+  * Still open: Vikram also talked that their legal team is slow.
+TIMELINE
+  00:16 launch plan date (decision)
+  00:22 launch date Rahul's way (action)
+  00:36 landing page deadline (action)
+  00:42 ads budget amount (question)
+  00:54 agreement on ads budget (action)
+  01:03 vendor contract deadline (action)
+  01:10 referral program (action)
+  01:19 referral program idea (dropped)
+  01:23 referral program decision (action)
+  01:27 agreement on referral drop (decision)
+  01:30 customer feedback deck (action)
+  01:38 customer feedback deck importance (decision)
+  01:41 beta testing user target (action)
+  01:47 beta testing user count (decision)
+  01:56 app testing confirmation (action)
+  01:59 intern for social media (question)
+  02:04 intern search (action)
+  02:09 legal team speed issue (question)
+  02:17 launch date change (decision)
+  02:25 launch date confirmation (decision)
+  02:27 launch date final (decision)
+  02:31 testing and landing page deadline (action)
+  02:37 app testing deadline (action)
+  02:43 all tasks confirmed (decision)
+  02:46 closing (decision)
